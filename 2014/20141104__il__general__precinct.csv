@@ -1,4 +1,4 @@
-county,precinct,office,district,party,EISCandidateID,candidate,votes
+county,precinct,office,district,party,eiscandidateid,candidate,votes
 ADAMS,BEVERLY,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,27
 ADAMS,BEVERLY,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",98
 ADAMS,BEVERLY,U.S. Senate,,Libertarian,6800,SHARON HANSEN,5
@@ -214945,7 +214945,7 @@ ST. CLAIR,St Clair 23,Governor,,NonPartisan,50004,Write-in,2
 ST. CLAIR,St Clair 24,Governor,,Democratic,180,QUINN ( PAT,109
 ST. CLAIR,St Clair 24,Governor,,Republican,155,RAUNER SANGUINETTI,284
 ST. CLAIR,St Clair 24,Governor,,Libertarian,6820,GRIMM ( CHAD,9
-ST. CLAIR,St Clair 24,Governor,,NonPartisan,50004,Write-in,-1
+ST. CLAIR,St Clair 24,Governor,,NonPartisan,50004,Write-in,0
 ST. CLAIR,St Clair 24,Governor,,NonPartisan,9005,SCRUGGS MICHAEL,0
 ST. CLAIR,St Clair 25,Governor,,Democratic,180,QUINN ( PAT,335
 ST. CLAIR,St Clair 25,Governor,,Republican,155,RAUNER SANGUINETTI,208
@@ -217182,7 +217182,7 @@ ST. CLAIR,St Clair 11,State Comptroller,,NonPartisan,50003,Write-in,0
 ST. CLAIR,St Clair 12,State Comptroller,,Democratic,6900,SIMON SHEILA,188
 ST. CLAIR,St Clair 12,State Comptroller,,Republican,6895,TOPINKA JUDY BAAR,222
 ST. CLAIR,St Clair 12,State Comptroller,,Libertarian,6905,FOX JULIE,23
-ST. CLAIR,St Clair 12,State Comptroller,,NonPartisan,50003,Write-in,-1
+ST. CLAIR,St Clair 12,State Comptroller,,NonPartisan,50003,Write-in,0
 ST. CLAIR,St Clair 13,State Comptroller,,Democratic,6900,SIMON SHEILA,136
 ST. CLAIR,St Clair 13,State Comptroller,,Republican,6895,TOPINKA JUDY BAAR,286
 ST. CLAIR,St Clair 13,State Comptroller,,Libertarian,6905,FOX JULIE,21
