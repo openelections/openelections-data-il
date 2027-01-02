@@ -221,7 +221,7 @@ ADAMS,RIVERSIDE 3,U.S. Senate,,Libertarian,6800,SHARON HANSEN,8
 ADAMS,URSA,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,89
 ADAMS,URSA,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",299
 ADAMS,URSA,U.S. Senate,,Libertarian,6800,SHARON HANSEN,11
-ADAMS,,U.S. Senate,,NONPARTISAN,50005,write-in,21
+ADAMS,Countywide,U.S. Senate,,NONPARTISAN,50005,write-in,21
 ADAMS,BEVERLY,Governor,,Democratic,180,(PAT QUINN,13
 ADAMS,BEVERLY,Governor,,Republican,155,(BRUCE RAUNER,115
 ADAMS,BEVERLY,Governor,,Libertarian,6820,(CHAD GRIMM,5
@@ -444,7 +444,7 @@ ADAMS,RIVERSIDE 3,Governor,,Libertarian,6820,(CHAD GRIMM,13
 ADAMS,URSA,Governor,,Democratic,180,(PAT QUINN,61
 ADAMS,URSA,Governor,,Republican,155,(BRUCE RAUNER,323
 ADAMS,URSA,Governor,,Libertarian,6820,(CHAD GRIMM,16
-ADAMS,,Governor,,NONPARTISAN,50004,write-in,39
+ADAMS,Countywide,Governor,,NONPARTISAN,50004,write-in,39
 ADAMS,BEVERLY,Attorney General,,Democratic,6850,LISA MADIGAN,54
 ADAMS,BEVERLY,Attorney General,,Republican,6845,PAUL M. SCHIMPF,76
 ADAMS,BEVERLY,Attorney General,,Libertarian,6855,BEN KOYL,2
@@ -1111,7 +1111,7 @@ ADAMS,RIVERSIDE 3,State Comptroller,,Libertarian,6905,JULIE FOX,18
 ADAMS,URSA,State Comptroller,,Democratic,6900,SHEILA SIMON,77
 ADAMS,URSA,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,303
 ADAMS,URSA,State Comptroller,,Libertarian,6905,JULIE FOX,18
-ADAMS,,State Comptroller,,NONPARTISAN,50003,write-in,13
+ADAMS,Countywide,State Comptroller,,NONPARTISAN,50003,write-in,13
 ADAMS,BEVERLY,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,35
 ADAMS,BEVERLY,State Treasurer,,Republican,6920,TOM CROSS,86
 ADAMS,BEVERLY,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,6
@@ -1622,7 +1622,7 @@ ALEXANDER,TAMMS,Governor,,Libertarian,6820,GRIMM/CUMMINGS,38
 ALEXANDER,THEBES,Governor,,Democratic,180,QUINN/VALLAS,55
 ALEXANDER,THEBES,Governor,,Republican,155,RAUNER/SANGUINETTI,205
 ALEXANDER,THEBES,Governor,,Libertarian,6820,GRIMM/CUMMINGS,24
-ALEXANDER,,Governor,,NONPARTISAN,50007,write-in,6
+ALEXANDER,Countywide,Governor,,NONPARTISAN,50007,write-in,6
 ALEXANDER,CACHE,Attorney General,,Democratic,6850,LISA MADIGAN,61
 ALEXANDER,CACHE,Attorney General,,Republican,6845,PAUL M. SCHIMPF,29
 ALEXANDER,CACHE,Attorney General,,Libertarian,6855,BEN KOYL,6
@@ -1722,7 +1722,7 @@ ALEXANDER,TAMMS,State Comptroller,,Libertarian,6905,JULIE FOX,13
 ALEXANDER,THEBES,State Comptroller,,Democratic,6900,SHEILA SIMON,107
 ALEXANDER,THEBES,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,156
 ALEXANDER,THEBES,State Comptroller,,Libertarian,6905,JULIE FOX,17
-ALEXANDER,,State Comptroller,,NONPARTISAN,50006,write-in,2
+ALEXANDER,Countywide,State Comptroller,,NONPARTISAN,50006,write-in,2
 ALEXANDER,CACHE,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,56
 ALEXANDER,CACHE,State Treasurer,,Republican,6920,TOM CROSS,32
 ALEXANDER,CACHE,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,4
@@ -1800,7 +1800,7 @@ ALEXANDER,OLIVE BRANCH,State Representative,118,Democratic,8230,BRANDON W. PHELP
 ALEXANDER,SANDUSKY,State Representative,118,Democratic,8230,BRANDON W. PHELPS,88
 ALEXANDER,TAMMS,State Representative,118,Democratic,8230,BRANDON W. PHELPS,318
 ALEXANDER,THEBES,State Representative,118,Democratic,8230,BRANDON W. PHELPS,212
-ALEXANDER,,State Representative,118,NONPARTISAN,50005,write-in,53
+ALEXANDER,Countywide,State Representative,118,NONPARTISAN,50005,write-in,53
 BOND,BURGESS 1,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,128
 BOND,BURGESS 1,U.S. Senate,,Republican,6790,JAMES D. OBERWEIS,131
 BOND,BURGESS 1,U.S. Senate,,Libertarian,6800,SHARON HANSEN,12
@@ -3487,7 +3487,7 @@ BROWN,VERSAILLES TOWNSHIP 1,Governor,,Libertarian,6820,GRIMM/CUMMINGS,5
 BROWN,VERSAILLES TOWNSHIP 2,Governor,,Democratic,180,QUINN/VALLAS,29
 BROWN,VERSAILLES TOWNSHIP 2,Governor,,Republican,155,RAUNER/SANGUINETTI,81
 BROWN,VERSAILLES TOWNSHIP 2,Governor,,Libertarian,6820,GRIMM/CUMMINGS,8
-BROWN,,Governor,,NONPARTISAN,50001,write-in,2
+BROWN,Countywide,Governor,,NONPARTISAN,50001,write-in,2
 BROWN,BUCKHORN TOWNSHIP,Attorney General,,Democratic,6850,LISA MADIGAN,10
 BROWN,BUCKHORN TOWNSHIP,Attorney General,,Republican,6845,PAUL M. SCHIMPF,25
 BROWN,BUCKHORN TOWNSHIP,Attorney General,,Libertarian,6855,BEN KOYL,1
@@ -4919,7 +4919,7 @@ CALHOUN,POINT PRECINCT,Governor,,Libertarian,6820,GRIMM/CUMMINGS,23
 CALHOUN,RICHWOODS PRECINCT,Governor,,Democratic,180,QUINN/VALLAS,111
 CALHOUN,RICHWOODS PRECINCT,Governor,,Republican,155,RAUNER/SANGUINETTI,214
 CALHOUN,RICHWOODS PRECINCT,Governor,,Libertarian,6820,GRIMM/CUMMINGS,17
-CALHOUN,,Governor,,NONPARTISAN,50009,write-in,5
+CALHOUN,Countywide,Governor,,NONPARTISAN,50009,write-in,5
 CALHOUN,BELLEVIEW PRECINCT,Attorney General,,Democratic,6850,LISA MADIGAN,18
 CALHOUN,BELLEVIEW PRECINCT,Attorney General,,Republican,6845,PAUL M. SCHIMPF,61
 CALHOUN,BELLEVIEW PRECINCT,Attorney General,,Libertarian,6855,BEN KOYL,0
@@ -6828,7 +6828,7 @@ CHAMPAIGN,Urbana 3,Governor,,Libertarian,6820,(Chad Grimm,22
 CHAMPAIGN,Urbana 4,Governor,,Democratic,180,(Pat Quinn,265
 CHAMPAIGN,Urbana 4,Governor,,Republican,155,(Bruce Rauner,314
 CHAMPAIGN,Urbana 4,Governor,,Libertarian,6820,(Chad Grimm,34
-CHAMPAIGN,,Governor,,Nonpartisan,50001,write-in,191
+CHAMPAIGN,Countywide,Governor,,Nonpartisan,50001,write-in,191
 CHAMPAIGN,Ayers,Attorney General,,Democratic,6850,Lisa Madigan,59
 CHAMPAIGN,Ayers,Attorney General,,Republican,6845,Paul M. Schimpf,114
 CHAMPAIGN,Ayers,Attorney General,,Libertarian,6855,Ben Koyl,6
@@ -7537,7 +7537,7 @@ CHAMPAIGN,Urbana 3,Secretary of State,,Libertarian,6880,Christopher Michel,19
 CHAMPAIGN,Urbana 4,Secretary of State,,Democratic,6875,Jesse White,338
 CHAMPAIGN,Urbana 4,Secretary of State,,Republican,6870,Michael Webster,248
 CHAMPAIGN,Urbana 4,Secretary of State,,Libertarian,6880,Christopher Michel,29
-CHAMPAIGN,,Secretary of State,,Nonpartisan,50002,write-in,108
+CHAMPAIGN,Countywide,Secretary of State,,Nonpartisan,50002,write-in,108
 CHAMPAIGN,Ayers,State Comptroller,,Democratic,6900,Sheila Simon,40
 CHAMPAIGN,Ayers,State Comptroller,,Republican,6895,Judy Baar Topinka,125
 CHAMPAIGN,Ayers,State Comptroller,,Libertarian,6905,Julie Fox,11
@@ -7892,7 +7892,7 @@ CHAMPAIGN,Urbana 3,State Comptroller,,Libertarian,6905,Julie Fox,24
 CHAMPAIGN,Urbana 4,State Comptroller,,Democratic,6900,Sheila Simon,235
 CHAMPAIGN,Urbana 4,State Comptroller,,Republican,6895,Judy Baar Topinka,345
 CHAMPAIGN,Urbana 4,State Comptroller,,Libertarian,6905,Julie Fox,30
-CHAMPAIGN,,State Comptroller,,Nonpartisan,50000,write-in,56
+CHAMPAIGN,Countywide,State Comptroller,,Nonpartisan,50000,write-in,56
 CHAMPAIGN,Ayers,State Treasurer,,Democratic,6925,Michael W. Frerichs,72
 CHAMPAIGN,Ayers,State Treasurer,,Republican,6920,Tom Cross,102
 CHAMPAIGN,Ayers,State Treasurer,,Libertarian,6930,Matthew Skopek,3
@@ -11751,7 +11751,7 @@ CITY OF BLOOMINGTON,City of Bloomington 51,Governor,,Libertarian,6820,(Chad Grim
 CITY OF BLOOMINGTON,City of Bloomington 52,Governor,,Democratic,180,(Pat Quinn,98
 CITY OF BLOOMINGTON,City of Bloomington 52,Governor,,Republican,155,(Bruce Rauner,363
 CITY OF BLOOMINGTON,City of Bloomington 52,Governor,,Libertarian,6820,(Chad Grimm,18
-CITY OF BLOOMINGTON,,Governor,,NONPARTISAN,50007,write-in,71
+CITY OF BLOOMINGTON,Countywide,Governor,,NONPARTISAN,50007,write-in,71
 CITY OF BLOOMINGTON,City of Bloomington 01,Attorney General,,Democratic,6850,Lisa Madigan,249
 CITY OF BLOOMINGTON,City of Bloomington 01,Attorney General,,Republican,6845,Paul M. Schimpf,116
 CITY OF BLOOMINGTON,City of Bloomington 01,Attorney General,,Libertarian,6855,Ben Koyl,9
@@ -12064,7 +12064,7 @@ CITY OF BLOOMINGTON,City of Bloomington 51,Secretary of State,,Libertarian,6880,
 CITY OF BLOOMINGTON,City of Bloomington 52,Secretary of State,,Democratic,6875,Jesse White,176
 CITY OF BLOOMINGTON,City of Bloomington 52,Secretary of State,,Republican,6870,Michael Webster,285
 CITY OF BLOOMINGTON,City of Bloomington 52,Secretary of State,,Libertarian,6880,Christopher Michel,13
-CITY OF BLOOMINGTON,,Secretary of State,,NONPARTISAN,50008,write-in,24
+CITY OF BLOOMINGTON,Countywide,Secretary of State,,NONPARTISAN,50008,write-in,24
 CITY OF BLOOMINGTON,City of Bloomington 01,State Comptroller,,Democratic,6900,Sheila Simon,229
 CITY OF BLOOMINGTON,City of Bloomington 01,State Comptroller,,Republican,6895,Judy Baar Topinka,127
 CITY OF BLOOMINGTON,City of Bloomington 01,State Comptroller,,Libertarian,6905,Julie Fox,19
@@ -12221,7 +12221,7 @@ CITY OF BLOOMINGTON,City of Bloomington 51,State Comptroller,,Libertarian,6905,J
 CITY OF BLOOMINGTON,City of Bloomington 52,State Comptroller,,Democratic,6900,Sheila Simon,109
 CITY OF BLOOMINGTON,City of Bloomington 52,State Comptroller,,Republican,6895,Judy Baar Topinka,334
 CITY OF BLOOMINGTON,City of Bloomington 52,State Comptroller,,Libertarian,6905,Julie Fox,28
-CITY OF BLOOMINGTON,,State Comptroller,,NONPARTISAN,50006,write-in,28
+CITY OF BLOOMINGTON,Countywide,State Comptroller,,NONPARTISAN,50006,write-in,28
 CITY OF BLOOMINGTON,City of Bloomington 01,State Treasurer,,Democratic,6925,Michael W. Frerichs,221
 CITY OF BLOOMINGTON,City of Bloomington 01,State Treasurer,,Republican,6920,Tom Cross,130
 CITY OF BLOOMINGTON,City of Bloomington 01,State Treasurer,,Libertarian,6930,Matthew Skopek,18
@@ -62867,7 +62867,7 @@ CITY OF DANVILLE,PRECINCT 8,Governor,,Libertarian,6820,GRIMM/CUMMINGS,2
 CITY OF DANVILLE,PRECINCT 9,Governor,,Democratic,180,QUINN/VALLAS,79
 CITY OF DANVILLE,PRECINCT 9,Governor,,Republican,155,RAUNER/SANGUINETTI,24
 CITY OF DANVILLE,PRECINCT 9,Governor,,Libertarian,6820,GRIMM/CUMMINGS,3
-CITY OF DANVILLE,,Governor,,NONPARTISAN,50021,write-in,15
+CITY OF DANVILLE,Countywide,Governor,,NONPARTISAN,50021,write-in,15
 CITY OF DANVILLE,PRECINCT 1,Attorney General,,Democratic,6850,LISA MADIGAN,155
 CITY OF DANVILLE,PRECINCT 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,182
 CITY OF DANVILLE,PRECINCT 1,Attorney General,,Libertarian,6855,BEN KOYL,10
@@ -63165,7 +63165,7 @@ CITY OF DANVILLE,PRECINCT 8,State Comptroller,,Libertarian,6905,JULIE FOX,1
 CITY OF DANVILLE,PRECINCT 9,State Comptroller,,Democratic,6900,SHEILA SIMON,72
 CITY OF DANVILLE,PRECINCT 9,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,30
 CITY OF DANVILLE,PRECINCT 9,State Comptroller,,Libertarian,6905,JULIE FOX,2
-CITY OF DANVILLE,,State Comptroller,,NONPARTISAN,50020,write-in,3
+CITY OF DANVILLE,Countywide,State Comptroller,,NONPARTISAN,50020,write-in,3
 CITY OF DANVILLE,PRECINCT 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,178
 CITY OF DANVILLE,PRECINCT 1,State Treasurer,,Republican,6920,TOM CROSS,161
 CITY OF DANVILLE,PRECINCT 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,7
@@ -63439,7 +63439,7 @@ CITY OF EAST ST. LOUIS,PRECINCT 24,U.S. Senate,,Libertarian,6800,(13) SHARON HAN
 CITY OF EAST ST. LOUIS,PRECINCT 25,U.S. Senate,,Democratic,6795,(12) RICHARD J. DURBIN,293
 CITY OF EAST ST. LOUIS,PRECINCT 25,U.S. Senate,,Republican,6790,"(11) JAMES D. ""JIM"" OBERWEIS",9
 CITY OF EAST ST. LOUIS,PRECINCT 25,U.S. Senate,,Libertarian,6800,(13) SHARON HANSEN,9
-CITY OF EAST ST. LOUIS,,U.S. Senate,,NONPARTISAN,50009,write-in,4
+CITY OF EAST ST. LOUIS,Countywide,U.S. Senate,,NONPARTISAN,50009,write-in,4
 CITY OF EAST ST. LOUIS,PRECINCT 01,Governor,,Democratic,180,(15) QUINN/VALLAS,448
 CITY OF EAST ST. LOUIS,PRECINCT 01,Governor,,Republican,155,(14) RAUNER/SANGUINETTI,17
 CITY OF EAST ST. LOUIS,PRECINCT 01,Governor,,Libertarian,6820,(16) GRIMM/CUMMINGS,7
@@ -63515,7 +63515,7 @@ CITY OF EAST ST. LOUIS,PRECINCT 24,Governor,,Libertarian,6820,(16) GRIMM/CUMMING
 CITY OF EAST ST. LOUIS,PRECINCT 25,Governor,,Democratic,180,(15) QUINN/VALLAS,287
 CITY OF EAST ST. LOUIS,PRECINCT 25,Governor,,Republican,155,(14) RAUNER/SANGUINETTI,17
 CITY OF EAST ST. LOUIS,PRECINCT 25,Governor,,Libertarian,6820,(16) GRIMM/CUMMINGS,10
-CITY OF EAST ST. LOUIS,,Governor,,NONPARTISAN,50007,write-in,11
+CITY OF EAST ST. LOUIS,Countywide,Governor,,NONPARTISAN,50007,write-in,11
 CITY OF EAST ST. LOUIS,PRECINCT 01,Attorney General,,Democratic,6850,(18) LISA MADIGAN,456
 CITY OF EAST ST. LOUIS,PRECINCT 01,Attorney General,,Republican,6845,(17) PAUL M. SCHIMPF,5
 CITY OF EAST ST. LOUIS,PRECINCT 01,Attorney General,,Libertarian,6855,(19) BEN KOYL,6
@@ -63666,7 +63666,7 @@ CITY OF EAST ST. LOUIS,PRECINCT 24,Secretary of State,,Libertarian,6880,(22) CHR
 CITY OF EAST ST. LOUIS,PRECINCT 25,Secretary of State,,Democratic,6875,(21) JESSE WHITE,303
 CITY OF EAST ST. LOUIS,PRECINCT 25,Secretary of State,,Republican,6870,(20) MICHAEL WEBSTER,8
 CITY OF EAST ST. LOUIS,PRECINCT 25,Secretary of State,,Libertarian,6880,(22) CHRISTOPHER MICHEL,2
-CITY OF EAST ST. LOUIS,,Secretary of State,,NONPARTISAN,50008,write-in,1
+CITY OF EAST ST. LOUIS,Countywide,Secretary of State,,NONPARTISAN,50008,write-in,1
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Comptroller,,Democratic,6900,(24) SHEILA SIMON,441
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Comptroller,,Republican,6895,(23) JUDY BAAR TOPINKA,27
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Comptroller,,Libertarian,6905,(25) JULIE FOX,7
@@ -63742,7 +63742,7 @@ CITY OF EAST ST. LOUIS,PRECINCT 24,State Comptroller,,Libertarian,6905,(25) JULI
 CITY OF EAST ST. LOUIS,PRECINCT 25,State Comptroller,,Democratic,6900,(24) SHEILA SIMON,286
 CITY OF EAST ST. LOUIS,PRECINCT 25,State Comptroller,,Republican,6895,(23) JUDY BAAR TOPINKA,17
 CITY OF EAST ST. LOUIS,PRECINCT 25,State Comptroller,,Libertarian,6905,(25) JULIE FOX,5
-CITY OF EAST ST. LOUIS,,State Comptroller,,NONPARTISAN,50006,write-in,3
+CITY OF EAST ST. LOUIS,Countywide,State Comptroller,,NONPARTISAN,50006,write-in,3
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Treasurer,,Democratic,6925,(27) MICHAEL W. FRERICHS,447
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Treasurer,,Republican,6920,(26) TOM CROSS,14
 CITY OF EAST ST. LOUIS,PRECINCT 01,State Treasurer,,Libertarian,6930,(28) MATTHEW SKOPEK,6
@@ -64052,7 +64052,7 @@ CITY OF GALESBURG,PRECINCT 8,U.S. Senate,,Libertarian,6800,SHARON HANSEN,11
 CITY OF GALESBURG,PRECINCT 9,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,159
 CITY OF GALESBURG,PRECINCT 9,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",74
 CITY OF GALESBURG,PRECINCT 9,U.S. Senate,,Libertarian,6800,SHARON HANSEN,13
-CITY OF GALESBURG,,U.S. Senate,,NONPARTISAN,50022,write-in,9
+CITY OF GALESBURG,Countywide,U.S. Senate,,NONPARTISAN,50022,write-in,9
 CITY OF GALESBURG,PRECINCT 1,Governor,,Democratic,180,(PAT QUINN,153
 CITY OF GALESBURG,PRECINCT 1,Governor,,Republican,155,(BRUCE RAUNER,272
 CITY OF GALESBURG,PRECINCT 1,Governor,,Libertarian,6820,(CHAD GRIMM,18
@@ -64131,7 +64131,7 @@ CITY OF GALESBURG,PRECINCT 8,Governor,,Libertarian,6820,(CHAD GRIMM,13
 CITY OF GALESBURG,PRECINCT 9,Governor,,Democratic,180,(PAT QUINN,145
 CITY OF GALESBURG,PRECINCT 9,Governor,,Republican,155,(BRUCE RAUNER,91
 CITY OF GALESBURG,PRECINCT 9,Governor,,Libertarian,6820,(CHAD GRIMM,13
-CITY OF GALESBURG,,Governor,,NONPARTISAN,50020,write-in,19
+CITY OF GALESBURG,Countywide,Governor,,NONPARTISAN,50020,write-in,19
 CITY OF GALESBURG,PRECINCT 1,Attorney General,,Democratic,6850,LISA MADIGAN,193
 CITY OF GALESBURG,PRECINCT 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,244
 CITY OF GALESBURG,PRECINCT 1,Attorney General,,Libertarian,6855,BEN KOYL,10
@@ -64288,7 +64288,7 @@ CITY OF GALESBURG,PRECINCT 8,Secretary of State,,Libertarian,6880,CHRISTOPHER MI
 CITY OF GALESBURG,PRECINCT 9,Secretary of State,,Democratic,6875,JESSE WHITE,179
 CITY OF GALESBURG,PRECINCT 9,Secretary of State,,Republican,6870,MICHAEL WEBSTER,55
 CITY OF GALESBURG,PRECINCT 9,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,13
-CITY OF GALESBURG,,Secretary of State,,NONPARTISAN,50021,write-in,11
+CITY OF GALESBURG,Countywide,Secretary of State,,NONPARTISAN,50021,write-in,11
 CITY OF GALESBURG,PRECINCT 1,State Comptroller,,Democratic,6900,SHEILA SIMON,148
 CITY OF GALESBURG,PRECINCT 1,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,280
 CITY OF GALESBURG,PRECINCT 1,State Comptroller,,Libertarian,6905,JULIE FOX,20
@@ -64367,7 +64367,7 @@ CITY OF GALESBURG,PRECINCT 8,State Comptroller,,Libertarian,6905,JULIE FOX,5
 CITY OF GALESBURG,PRECINCT 9,State Comptroller,,Democratic,6900,SHEILA SIMON,144
 CITY OF GALESBURG,PRECINCT 9,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,91
 CITY OF GALESBURG,PRECINCT 9,State Comptroller,,Libertarian,6905,JULIE FOX,15
-CITY OF GALESBURG,,State Comptroller,,NONPARTISAN,50019,write-in,3
+CITY OF GALESBURG,Countywide,State Comptroller,,NONPARTISAN,50019,write-in,3
 CITY OF GALESBURG,PRECINCT 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,154
 CITY OF GALESBURG,PRECINCT 1,State Treasurer,,Republican,6920,TOM CROSS,269
 CITY OF GALESBURG,PRECINCT 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,18
@@ -67042,7 +67042,7 @@ CITY OF ROCKFORD,Wd 9 Pct 5,Governor,,Libertarian,6820,(CHAD GRIMM (ALEXANDER CU
 CITY OF ROCKFORD,Wd 9 Pct 6,Governor,,Democratic,180,(PAT QUINN (PAUL VALLAS,229
 CITY OF ROCKFORD,Wd 9 Pct 6,Governor,,Republican,155,(BRUCE RAUNER (EVELYN SANGUINETTI,318
 CITY OF ROCKFORD,Wd 9 Pct 6,Governor,,Libertarian,6820,(CHAD GRIMM (ALEXANDER CUMMINGS,18
-CITY OF ROCKFORD,,Governor,,NONPARTISAN,50028,write-in,65
+CITY OF ROCKFORD,Countywide,Governor,,NONPARTISAN,50028,write-in,65
 CITY OF ROCKFORD,Wd 1 Pct 1,Attorney General,,Democratic,6850,LISA MADIGAN,256
 CITY OF ROCKFORD,Wd 1 Pct 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,300
 CITY OF ROCKFORD,Wd 1 Pct 1,Attorney General,,Libertarian,6855,BEN KOYL,13
@@ -67559,7 +67559,7 @@ CITY OF ROCKFORD,Wd 9 Pct 5,Secretary of State,,Libertarian,6880,CHRISTOPHER MIC
 CITY OF ROCKFORD,Wd 9 Pct 6,Secretary of State,,Democratic,6875,JESSE WHITE,365
 CITY OF ROCKFORD,Wd 9 Pct 6,Secretary of State,,Republican,6870,MICHAEL WEBSTER,187
 CITY OF ROCKFORD,Wd 9 Pct 6,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,8
-CITY OF ROCKFORD,,Secretary of State,,NONPARTISAN,50029,write-in,23
+CITY OF ROCKFORD,Countywide,Secretary of State,,NONPARTISAN,50029,write-in,23
 CITY OF ROCKFORD,Wd 1 Pct 1,State Comptroller,,Democratic,6900,SHEILA SIMON,132
 CITY OF ROCKFORD,Wd 1 Pct 1,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,413
 CITY OF ROCKFORD,Wd 1 Pct 1,State Comptroller,,Libertarian,6905,JULIE FOX,24
@@ -67818,7 +67818,7 @@ CITY OF ROCKFORD,Wd 9 Pct 5,State Comptroller,,Libertarian,6905,JULIE FOX,15
 CITY OF ROCKFORD,Wd 9 Pct 6,State Comptroller,,Democratic,6900,SHEILA SIMON,179
 CITY OF ROCKFORD,Wd 9 Pct 6,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,359
 CITY OF ROCKFORD,Wd 9 Pct 6,State Comptroller,,Libertarian,6905,JULIE FOX,18
-CITY OF ROCKFORD,,State Comptroller,,NONPARTISAN,50027,write-in,31
+CITY OF ROCKFORD,Countywide,State Comptroller,,NONPARTISAN,50027,write-in,31
 CITY OF ROCKFORD,Wd 1 Pct 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,166
 CITY OF ROCKFORD,Wd 1 Pct 1,State Treasurer,,Republican,6920,TOM CROSS,381
 CITY OF ROCKFORD,Wd 1 Pct 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,18
@@ -68325,7 +68325,7 @@ CITY OF ROCKFORD,Wd 9 Pct 2,State Representative,67,Democratic,8420,LITESA E. WA
 CITY OF ROCKFORD,Wd 9 Pct 3,State Representative,67,Democratic,8420,LITESA E. WALLACE,230
 CITY OF ROCKFORD,Wd 9 Pct 4,State Representative,67,Democratic,8420,LITESA E. WALLACE,351
 CITY OF ROCKFORD,Wd 9 Pct 5,State Representative,67,Democratic,8420,LITESA E. WALLACE,306
-CITY OF ROCKFORD,,State Representative,67,NONPARTISAN,50026,write-in,460
+CITY OF ROCKFORD,Countywide,State Representative,67,NONPARTISAN,50026,write-in,460
 CITY OF ROCKFORD,Wd 1 Pct 1,State Representative,68,Republican,7860,JOHN M. CABELLO,109
 CITY OF ROCKFORD,Wd 1 Pct 2,State Representative,68,Republican,7860,JOHN M. CABELLO,398
 CITY OF ROCKFORD,Wd 1 Pct 5,State Representative,68,Republican,7860,JOHN M. CABELLO,229
@@ -69060,7 +69060,7 @@ CLAY,STANFORD,Governor,,Libertarian,6820,GRIMM/CUMMINGS,16
 CLAY,XENIA,Governor,,Democratic,180,QUINN/VALLAS,31
 CLAY,XENIA,Governor,,Republican,155,RAUNER/SANGUINETTI,141
 CLAY,XENIA,Governor,,Libertarian,6820,GRIMM/CUMMINGS,15
-CLAY,,Governor,,NONPARTISAN,50004,write-in,20
+CLAY,Countywide,Governor,,NONPARTISAN,50004,write-in,20
 CLAY,BIBLE GROVE,Attorney General,,Democratic,6850,LISA MADIGAN,42
 CLAY,BIBLE GROVE,Attorney General,,Republican,6845,PAUL M. SCHIMPF,80
 CLAY,BIBLE GROVE,Attorney General,,Libertarian,6855,BEN KOYL,3
@@ -69259,7 +69259,7 @@ CLAY,STANFORD,State Comptroller,,Libertarian,6905,JULIE FOX,15
 CLAY,XENIA,State Comptroller,,Democratic,6900,SHEILA SIMON,35
 CLAY,XENIA,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,130
 CLAY,XENIA,State Comptroller,,Libertarian,6905,JULIE FOX,15
-CLAY,,State Comptroller,,NONPARTISAN,50003,write-in,1
+CLAY,Countywide,State Comptroller,,NONPARTISAN,50003,write-in,1
 CLAY,BIBLE GROVE,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,34
 CLAY,BIBLE GROVE,State Treasurer,,Republican,6920,TOM CROSS,82
 CLAY,BIBLE GROVE,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,4
@@ -112441,7 +112441,7 @@ DeKALB,SYCAMORE 13,U.S. Senate,,Libertarian,6800,Sharon Hansen,16
 DeKALB,VICTOR 01,U.S. Senate,,Democratic,6795,Richard J. Durbin,38
 DeKALB,VICTOR 01,U.S. Senate,,Republican,6790,"James D. ""Jim"" Oberweis",104
 DeKALB,VICTOR 01,U.S. Senate,,Libertarian,6800,Sharon Hansen,4
-DeKALB,,U.S. Senate,,NONPARTISAN,50002,write-in,28
+DeKALB,Countywide,U.S. Senate,,NONPARTISAN,50002,write-in,28
 DeKALB,AFTON 01,Governor,,Democratic,180,(Pat Quinn,162
 DeKALB,AFTON 01,Governor,,Republican,155,(Bruce Rauner,199
 DeKALB,AFTON 01,Governor,,Libertarian,6820,(Chad Grimm,12
@@ -112712,7 +112712,7 @@ DeKALB,SYCAMORE 13,Governor,,Libertarian,6820,(Chad Grimm,13
 DeKALB,VICTOR 01,Governor,,Democratic,180,(Pat Quinn,34
 DeKALB,VICTOR 01,Governor,,Republican,155,(Bruce Rauner,109
 DeKALB,VICTOR 01,Governor,,Libertarian,6820,(Chad Grimm,3
-DeKALB,,Governor,,NONPARTISAN,50001,write-in,68
+DeKALB,Countywide,Governor,,NONPARTISAN,50001,write-in,68
 DeKALB,AFTON 01,Attorney General,,Democratic,6850,Lisa Madigan,192
 DeKALB,AFTON 01,Attorney General,,Republican,6845,Paul M. Schimpf,165
 DeKALB,AFTON 01,Attorney General,,Libertarian,6855,Ben Koyl,8
@@ -113523,7 +113523,7 @@ DeKALB,SYCAMORE 13,State Comptroller,,Libertarian,6905,Julie Fox,16
 DeKALB,VICTOR 01,State Comptroller,,Democratic,6900,Sheila Simon,30
 DeKALB,VICTOR 01,State Comptroller,,Republican,6895,Judy Baar Topinka,97
 DeKALB,VICTOR 01,State Comptroller,,Libertarian,6905,Julie Fox,16
-DeKALB,,State Comptroller,,NONPARTISAN,50000,write-in,24
+DeKALB,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,24
 DeKALB,AFTON 01,State Treasurer,,Democratic,6925,Michael W. Frerichs,151
 DeKALB,AFTON 01,State Treasurer,,Republican,6920,Tom Cross,188
 DeKALB,AFTON 01,State Treasurer,,Libertarian,6930,Matthew Skopek,13
@@ -135314,7 +135314,7 @@ EDWARDS,SHELBY 1,Governor,,Libertarian,6820,GRIMM/CUMMINGS,8
 EDWARDS,SHELBY 2,Governor,,Democratic,180,QUINN/VALLAS,17
 EDWARDS,SHELBY 2,Governor,,Republican,155,RAUNER/SANGUINETTI,90
 EDWARDS,SHELBY 2,Governor,,Libertarian,6820,GRIMM/CUMMINGS,5
-EDWARDS,,Governor,,NONPARTISAN,50006,write-in,17
+EDWARDS,Countywide,Governor,,NONPARTISAN,50006,write-in,17
 EDWARDS,ALBION 1,Attorney General,,Democratic,6850,LISA MADIGAN,96
 EDWARDS,ALBION 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,267
 EDWARDS,ALBION 1,Attorney General,,Libertarian,6855,BEN KOYL,19
@@ -135423,7 +135423,7 @@ EDWARDS,SHELBY 1,State Comptroller,,Libertarian,6905,JULIE FOX,6
 EDWARDS,SHELBY 2,State Comptroller,,Democratic,6900,SHEILA SIMON,23
 EDWARDS,SHELBY 2,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,79
 EDWARDS,SHELBY 2,State Comptroller,,Libertarian,6905,JULIE FOX,3
-EDWARDS,,State Comptroller,,NONPARTISAN,50005,write-in,2
+EDWARDS,Countywide,State Comptroller,,NONPARTISAN,50005,write-in,2
 EDWARDS,ALBION 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,72
 EDWARDS,ALBION 1,State Treasurer,,Republican,6920,TOM CROSS,272
 EDWARDS,ALBION 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,22
@@ -135718,7 +135718,7 @@ EFFINGHAM,WATSON 3,Governor,,Libertarian,6820,GRIMM/CUMMINGS,21
 EFFINGHAM,WEST,Governor,,Democratic,180,QUINN/VALLAS,36
 EFFINGHAM,WEST,Governor,,Republican,155,RAUNER/SANGUINETTI,166
 EFFINGHAM,WEST,Governor,,Libertarian,6820,GRIMM/CUMMINGS,9
-EFFINGHAM,,Governor,,NONPARTISAN,50008,write-in,17
+EFFINGHAM,Countywide,Governor,,NONPARTISAN,50008,write-in,17
 EFFINGHAM,BANNER,Attorney General,,Democratic,6850,LISA MADIGAN,38
 EFFINGHAM,BANNER,Attorney General,,Republican,6845,PAUL M. SCHIMPF,141
 EFFINGHAM,BANNER,Attorney General,,Libertarian,6855,BEN KOYL,4
@@ -136052,7 +136052,7 @@ EFFINGHAM,WATSON 3,State Comptroller,,Libertarian,6905,JULIE FOX,24
 EFFINGHAM,WEST,State Comptroller,,Democratic,6900,SHEILA SIMON,55
 EFFINGHAM,WEST,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,141
 EFFINGHAM,WEST,State Comptroller,,Libertarian,6905,JULIE FOX,10
-EFFINGHAM,,State Comptroller,,NONPARTISAN,50007,write-in,4
+EFFINGHAM,Countywide,State Comptroller,,NONPARTISAN,50007,write-in,4
 EFFINGHAM,BANNER,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,25
 EFFINGHAM,BANNER,State Treasurer,,Republican,6920,TOM CROSS,146
 EFFINGHAM,BANNER,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,8
@@ -140071,7 +140071,7 @@ GALLATIN,RIDGWAY,Governor,,Libertarian,6820,GRIMM/CUMMINGS,19
 GALLATIN,SHAWNEE,Governor,,Democratic,180,QUINN/VALLAS,22
 GALLATIN,SHAWNEE,Governor,,Republican,155,RAUNER/SANGUINETTI,32
 GALLATIN,SHAWNEE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,3
-GALLATIN,,Governor,,NONPARTISAN,50002,write-in,7
+GALLATIN,Countywide,Governor,,NONPARTISAN,50002,write-in,7
 GALLATIN,ASBURY,Attorney General,,Democratic,6850,LISA MADIGAN,16
 GALLATIN,ASBURY,Attorney General,,Republican,6845,PAUL M. SCHIMPF,29
 GALLATIN,ASBURY,Attorney General,,Libertarian,6855,BEN KOYL,1
@@ -140171,7 +140171,7 @@ GALLATIN,RIDGWAY,State Comptroller,,Libertarian,6905,JULIE FOX,22
 GALLATIN,SHAWNEE,State Comptroller,,Democratic,6900,SHEILA SIMON,33
 GALLATIN,SHAWNEE,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,20
 GALLATIN,SHAWNEE,State Comptroller,,Libertarian,6905,JULIE FOX,2
-GALLATIN,,State Comptroller,,NONPARTISAN,50001,write-in,2
+GALLATIN,Countywide,State Comptroller,,NONPARTISAN,50001,write-in,2
 GALLATIN,ASBURY,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,13
 GALLATIN,ASBURY,State Treasurer,,Republican,6920,TOM CROSS,31
 GALLATIN,ASBURY,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,1
@@ -140238,7 +140238,7 @@ GALLATIN,NORTH FORK,State Representative,118,Democratic,8230,BRANDON W. PHELPS,1
 GALLATIN,OMAHA,State Representative,118,Democratic,8230,BRANDON W. PHELPS,142
 GALLATIN,RIDGWAY,State Representative,118,Democratic,8230,BRANDON W. PHELPS,280
 GALLATIN,SHAWNEE,State Representative,118,Democratic,8230,BRANDON W. PHELPS,34
-GALLATIN,,State Representative,118,NONPARTISAN,50000,write-in,22
+GALLATIN,Countywide,State Representative,118,NONPARTISAN,50000,write-in,22
 GREENE,ATHENSVILLE 1,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,23
 GREENE,ATHENSVILLE 1,U.S. Senate,,Republican,6790,JAMES D. OBERWEIS,73
 GREENE,ATHENSVILLE 1,U.S. Senate,,Libertarian,6800,SHARON HANSEN,5
@@ -141845,7 +141845,7 @@ HAMILTON,SOUTH TWIGG,Governor,,Libertarian,6820,GRIMM/CUMMINGS,4
 HAMILTON,TWIGG,Governor,,Democratic,180,QUINN/VALLAS,41
 HAMILTON,TWIGG,Governor,,Republican,155,RAUNER/SANGUINETTI,127
 HAMILTON,TWIGG,Governor,,Libertarian,6820,GRIMM/CUMMINGS,16
-HAMILTON,,Governor,,NONPARTISAN,50010,write-in,8
+HAMILTON,Countywide,Governor,,NONPARTISAN,50010,write-in,8
 HAMILTON,BEAVER CREEK,Attorney General,,Democratic,6850,LISA MADIGAN,34
 HAMILTON,BEAVER CREEK,Attorney General,,Republican,6845,PAUL M. SCHIMPF,60
 HAMILTON,BEAVER CREEK,Attorney General,,Libertarian,6855,BEN KOYL,5
@@ -141990,7 +141990,7 @@ HAMILTON,SOUTH TWIGG,State Comptroller,,Libertarian,6905,JULIE FOX,4
 HAMILTON,TWIGG,State Comptroller,,Democratic,6900,SHEILA SIMON,73
 HAMILTON,TWIGG,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,92
 HAMILTON,TWIGG,State Comptroller,,Libertarian,6905,JULIE FOX,15
-HAMILTON,,State Comptroller,,NONPARTISAN,50009,write-in,2
+HAMILTON,Countywide,State Comptroller,,NONPARTISAN,50009,write-in,2
 HAMILTON,BEAVER CREEK,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,27
 HAMILTON,BEAVER CREEK,State Treasurer,,Republican,6920,TOM CROSS,60
 HAMILTON,BEAVER CREEK,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,8
@@ -142075,7 +142075,7 @@ HAMILTON,FLANNIGAN,State Representative,117,Democratic,8225,JOHN BRADLEY,66
 HAMILTON,KNIGHTS PRAIRIE,State Representative,117,Democratic,8225,JOHN BRADLEY,162
 HAMILTON,MCLEANSBORO 2,State Representative,117,Democratic,8225,JOHN BRADLEY,213
 HAMILTON,MCLEANSBORO 3,State Representative,117,Democratic,8225,JOHN BRADLEY,308
-HAMILTON,,State Representative,117,NONPARTISAN,50007,write-in,22
+HAMILTON,Countywide,State Representative,117,NONPARTISAN,50007,write-in,22
 HAMILTON,BEAVER CREEK,State Representative,118,Democratic,8230,BRANDON W. PHELPS,77
 HAMILTON,CROOK,State Representative,118,Democratic,8230,BRANDON W. PHELPS,111
 HAMILTON,CROUCH,State Representative,118,Democratic,8230,BRANDON W. PHELPS,133
@@ -142089,7 +142089,7 @@ HAMILTON,SOUTH CROUCH,State Representative,118,Democratic,8230,BRANDON W. PHELPS
 HAMILTON,SOUTH FLANNIGAN,State Representative,118,Democratic,8230,BRANDON W. PHELPS,37
 HAMILTON,SOUTH TWIGG,State Representative,118,Democratic,8230,BRANDON W. PHELPS,37
 HAMILTON,TWIGG,State Representative,118,Democratic,8230,BRANDON W. PHELPS,142
-HAMILTON,,State Representative,118,NONPARTISAN,50008,write-in,39
+HAMILTON,Countywide,State Representative,118,NONPARTISAN,50008,write-in,39
 HANCOCK,APPANOOSE,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,45
 HANCOCK,APPANOOSE,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",97
 HANCOCK,APPANOOSE,U.S. Senate,,Libertarian,6800,SHARON HANSEN,7
@@ -142294,7 +142294,7 @@ HANCOCK,WILCOX,Governor,,Libertarian,6820,GRIMM/CUMMINGS,2
 HANCOCK,WYTHE,Governor,,Democratic,180,QUINN/VALLAS,20
 HANCOCK,WYTHE,Governor,,Republican,155,RAUNER/SANGUINETTI,80
 HANCOCK,WYTHE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,4
-HANCOCK,,Governor,,NONPARTISAN,50004,write-in,12
+HANCOCK,Countywide,Governor,,NONPARTISAN,50004,write-in,12
 HANCOCK,APPANOOSE,Attorney General,,Democratic,6850,LISA MADIGAN,50
 HANCOCK,APPANOOSE,Attorney General,,Republican,6845,PAUL M. SCHIMPF,92
 HANCOCK,APPANOOSE,Attorney General,,Libertarian,6855,BEN KOYL,6
@@ -142601,7 +142601,7 @@ HANCOCK,WILCOX,State Comptroller,,Libertarian,6905,JULIE FOX,0
 HANCOCK,WYTHE,State Comptroller,,Democratic,6900,SHEILA SIMON,24
 HANCOCK,WYTHE,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,76
 HANCOCK,WYTHE,State Comptroller,,Libertarian,6905,JULIE FOX,3
-HANCOCK,,State Comptroller,,NONPARTISAN,50003,write-in,7
+HANCOCK,Countywide,State Comptroller,,NONPARTISAN,50003,write-in,7
 HANCOCK,APPANOOSE,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,43
 HANCOCK,APPANOOSE,State Treasurer,,Republican,6920,TOM CROSS,95
 HANCOCK,APPANOOSE,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,7
@@ -142989,7 +142989,7 @@ HENDERSON,STRONGHURST,U.S. Senate,,Libertarian,6800,SHARON HANSEN,12
 HENDERSON,TERRE HAUTE,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,31
 HENDERSON,TERRE HAUTE,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",65
 HENDERSON,TERRE HAUTE,U.S. Senate,,Libertarian,6800,SHARON HANSEN,1
-HENDERSON,,U.S. Senate,,NONPARTISAN,50011,write-in,4
+HENDERSON,Countywide,U.S. Senate,,NONPARTISAN,50011,write-in,4
 HENDERSON,BALD BLUFF,Governor,,Democratic,180,QUINN/VALLAS,29
 HENDERSON,BALD BLUFF,Governor,,Republican,155,RAUNER/SANGUINETTI,64
 HENDERSON,BALD BLUFF,Governor,,Libertarian,6820,GRIMM/CUMMINGS,5
@@ -143029,7 +143029,7 @@ HENDERSON,STRONGHURST,Governor,,Libertarian,6820,GRIMM/CUMMINGS,24
 HENDERSON,TERRE HAUTE,Governor,,Democratic,180,QUINN/VALLAS,16
 HENDERSON,TERRE HAUTE,Governor,,Republican,155,RAUNER/SANGUINETTI,79
 HENDERSON,TERRE HAUTE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,1
-HENDERSON,,Governor,,NONPARTISAN,50010,write-in,4
+HENDERSON,Countywide,Governor,,NONPARTISAN,50010,write-in,4
 HENDERSON,BALD BLUFF,Attorney General,,Democratic,6850,LISA MADIGAN,53
 HENDERSON,BALD BLUFF,Attorney General,,Republican,6845,PAUL M. SCHIMPF,42
 HENDERSON,BALD BLUFF,Attorney General,,Libertarian,6855,BEN KOYL,3
@@ -143147,7 +143147,7 @@ HENDERSON,STRONGHURST,State Comptroller,,Libertarian,6905,JULIE FOX,21
 HENDERSON,TERRE HAUTE,State Comptroller,,Democratic,6900,SHEILA SIMON,22
 HENDERSON,TERRE HAUTE,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,74
 HENDERSON,TERRE HAUTE,State Comptroller,,Libertarian,6905,JULIE FOX,1
-HENDERSON,,State Comptroller,,NONPARTISAN,50009,write-in,1
+HENDERSON,Countywide,State Comptroller,,NONPARTISAN,50009,write-in,1
 HENDERSON,BALD BLUFF,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,40
 HENDERSON,BALD BLUFF,State Treasurer,,Republican,6920,TOM CROSS,50
 HENDERSON,BALD BLUFF,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,5
@@ -143213,7 +143213,7 @@ HENDERSON,STRONGHURST,U.S. House,17,Democratic,7125,CHERI BUSTOS,162
 HENDERSON,STRONGHURST,U.S. House,17,Republican,7120,BOBBY SCHILLING,235
 HENDERSON,TERRE HAUTE,U.S. House,17,Democratic,7125,CHERI BUSTOS,26
 HENDERSON,TERRE HAUTE,U.S. House,17,Republican,7120,BOBBY SCHILLING,71
-HENDERSON,,U.S. House,17,NONPARTISAN,50012,write-in,7
+HENDERSON,Countywide,U.S. House,17,NONPARTISAN,50012,write-in,7
 HENDERSON,BALD BLUFF,State Representative,94,Republican,8035,RANDY E. FRESE,76
 HENDERSON,BIGGSVILLE,State Representative,94,Republican,8035,RANDY E. FRESE,168
 HENDERSON,CARMAN,State Representative,94,Republican,8035,RANDY E. FRESE,82
@@ -143539,7 +143539,7 @@ HENRY,WETHERSFIELD 4,Governor,,Libertarian,6820,(C. GRIMM/ A. CUMMINGS,12
 HENRY,YORKTOWN,Governor,,Democratic,180,(P. QUINN/ P. VALLAS,38
 HENRY,YORKTOWN,Governor,,Republican,155,(B. RAUNER/ E. SANGUINETTI,88
 HENRY,YORKTOWN,Governor,,Libertarian,6820,(C. GRIMM/ A. CUMMINGS,16
-HENRY,,Governor,,NONPARTISAN,50001,write-in,43
+HENRY,Countywide,Governor,,NONPARTISAN,50001,write-in,43
 HENRY,ALBA,Attorney General,,Democratic,6850,LISA MADIGAN,46
 HENRY,ALBA,Attorney General,,Republican,6845,PAUL M. SCHIMPF,39
 HENRY,ALBA,Attorney General,,Libertarian,6855,BEN KOYL,4
@@ -144008,7 +144008,7 @@ HENRY,WETHERSFIELD 4,State Comptroller,,Libertarian,6905,JULIE FOX,10
 HENRY,YORKTOWN,State Comptroller,,Democratic,6900,SHEILA SIMON,34
 HENRY,YORKTOWN,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,101
 HENRY,YORKTOWN,State Comptroller,,Libertarian,6905,JULIE FOX,9
-HENRY,,State Comptroller,,NONPARTISAN,50000,write-in,17
+HENRY,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,17
 HENRY,ALBA,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,39
 HENRY,ALBA,State Treasurer,,Republican,6920,TOM CROSS,48
 HENRY,ALBA,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,2
@@ -144269,7 +144269,7 @@ HENRY,WETHERSFIELD 4,U.S. House,17,Democratic,7125,CHERI BUSTOS,167
 HENRY,WETHERSFIELD 4,U.S. House,17,Republican,7120,BOBBY SCHILLING,151
 HENRY,YORKTOWN,U.S. House,17,Democratic,7125,CHERI BUSTOS,56
 HENRY,YORKTOWN,U.S. House,17,Republican,7120,BOBBY SCHILLING,88
-HENRY,,U.S. House,17,NONPARTISAN,50002,write-in,41
+HENRY,Countywide,U.S. House,17,NONPARTISAN,50002,write-in,41
 HENRY,COLONA 1,State Senate,36,Democratic,7275,MIKE JACOBS,230
 HENRY,COLONA 1,State Senate,36,Republican,7270,NEIL ANDERSON,523
 HENRY,COLONA 2,State Senate,36,Democratic,7275,MIKE JACOBS,240
@@ -147368,7 +147368,7 @@ JEFFERSON,WEBBER 1,Governor,,Libertarian,6820,GRIMM/CUMMINGS,26
 JEFFERSON,WEBBER 2,Governor,,Democratic,180,QUINN/VALLAS,95
 JEFFERSON,WEBBER 2,Governor,,Republican,155,RAUNER/SANGUINETTI,287
 JEFFERSON,WEBBER 2,Governor,,Libertarian,6820,GRIMM/CUMMINGS,23
-JEFFERSON,,Governor,,NONPARTISAN,50005,write-in,47
+JEFFERSON,Countywide,Governor,,NONPARTISAN,50005,write-in,47
 JEFFERSON,BALD HILL,Attorney General,,Democratic,6850,LISA MADIGAN,150
 JEFFERSON,BALD HILL,Attorney General,,Republican,6845,PAUL M. SCHIMPF,142
 JEFFERSON,BALD HILL,Attorney General,,Libertarian,6855,BEN KOYL,13
@@ -147567,7 +147567,7 @@ JEFFERSON,WEBBER 1,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,13
 JEFFERSON,WEBBER 2,Secretary of State,,Democratic,6875,JESSE WHITE,192
 JEFFERSON,WEBBER 2,Secretary of State,,Republican,6870,MICHAEL WEBSTER,210
 JEFFERSON,WEBBER 2,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,8
-JEFFERSON,,Secretary of State,,NONPARTISAN,50006,write-in,14
+JEFFERSON,Countywide,Secretary of State,,NONPARTISAN,50006,write-in,14
 JEFFERSON,BALD HILL,State Comptroller,,Democratic,6900,SHEILA SIMON,142
 JEFFERSON,BALD HILL,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,150
 JEFFERSON,BALD HILL,State Comptroller,,Libertarian,6905,JULIE FOX,19
@@ -147667,7 +147667,7 @@ JEFFERSON,WEBBER 1,State Comptroller,,Libertarian,6905,JULIE FOX,18
 JEFFERSON,WEBBER 2,State Comptroller,,Democratic,6900,SHEILA SIMON,142
 JEFFERSON,WEBBER 2,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,246
 JEFFERSON,WEBBER 2,State Comptroller,,Libertarian,6905,JULIE FOX,19
-JEFFERSON,,State Comptroller,,NONPARTISAN,50004,write-in,10
+JEFFERSON,Countywide,State Comptroller,,NONPARTISAN,50004,write-in,10
 JEFFERSON,BALD HILL,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,114
 JEFFERSON,BALD HILL,State Treasurer,,Republican,6920,TOM CROSS,163
 JEFFERSON,BALD HILL,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,16
@@ -147932,7 +147932,7 @@ JEFFERSON,WEBBER 1,State Representative,115,Democratic,8210,"WILLIAM ""BILL"" KI
 JEFFERSON,WEBBER 1,State Representative,115,Republican,8205,TERRI BRYANT,259
 JEFFERSON,WEBBER 2,State Representative,115,Democratic,8210,"WILLIAM ""BILL"" KILQUIST",115
 JEFFERSON,WEBBER 2,State Representative,115,Republican,8205,TERRI BRYANT,295
-JEFFERSON,,State Representative,115,NONPARTISAN,50003,write-in,45
+JEFFERSON,Countywide,State Representative,115,NONPARTISAN,50003,write-in,45
 JERSEY,ELSAH 1,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,154
 JERSEY,ELSAH 1,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",167
 JERSEY,ELSAH 1,U.S. Senate,,Libertarian,6800,SHARON HANSEN,12
@@ -148083,7 +148083,7 @@ JERSEY,ROSEDALE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,14
 JERSEY,RUYLE,Governor,,Democratic,180,QUINN/VALLAS,21
 JERSEY,RUYLE,Governor,,Republican,155,RAUNER/SANGUINETTI,132
 JERSEY,RUYLE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,6
-JERSEY,,Governor,,NONPARTISAN,50006,write-in,30
+JERSEY,Countywide,Governor,,NONPARTISAN,50006,write-in,30
 JERSEY,ELSAH 1,Attorney General,,Democratic,6850,LISA MADIGAN,149
 JERSEY,ELSAH 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,161
 JERSEY,ELSAH 1,Attorney General,,Libertarian,6855,BEN KOYL,23
@@ -148309,7 +148309,7 @@ JERSEY,ROSEDALE,State Comptroller,,Libertarian,6905,JULIE FOX,9
 JERSEY,RUYLE,State Comptroller,,Democratic,6900,SHEILA SIMON,30
 JERSEY,RUYLE,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,116
 JERSEY,RUYLE,State Comptroller,,Libertarian,6905,JULIE FOX,13
-JERSEY,,State Comptroller,,NONPARTISAN,50005,write-in,6
+JERSEY,Countywide,State Comptroller,,NONPARTISAN,50005,write-in,6
 JERSEY,ELSAH 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,131
 JERSEY,ELSAH 1,State Treasurer,,Republican,6920,TOM CROSS,172
 JERSEY,ELSAH 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,27
@@ -148659,7 +148659,7 @@ JoDAVIESS,WEST GALENA III,Governor,,Libertarian,6820,GRIMM/CUMMINGS,20
 JoDAVIESS,WOODBINE,Governor,,Democratic,180,QUINN/VALLAS,62
 JoDAVIESS,WOODBINE,Governor,,Republican,155,RAUNER/SANGUINETTI,163
 JoDAVIESS,WOODBINE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,11
-JoDAVIESS,,Governor,,NONPARTISAN,50001,write-in,8
+JoDAVIESS,Countywide,Governor,,NONPARTISAN,50001,write-in,8
 JoDAVIESS,APPLE RIVER,Attorney General,,Democratic,6850,LISA MADIGAN,53
 JoDAVIESS,APPLE RIVER,Attorney General,,Republican,6845,PAUL M. SCHIMPF,53
 JoDAVIESS,APPLE RIVER,Attorney General,,Libertarian,6855,BEN KOYL,6
@@ -149066,7 +149066,7 @@ JoDAVIESS,WEST GALENA III,U.S. House,17,Democratic,7125,CHERI BUSTOS,205
 JoDAVIESS,WEST GALENA III,U.S. House,17,Republican,7120,BOBBY SCHILLING,144
 JoDAVIESS,WOODBINE,U.S. House,17,Democratic,7125,CHERI BUSTOS,89
 JoDAVIESS,WOODBINE,U.S. House,17,Republican,7120,BOBBY SCHILLING,148
-JoDAVIESS,,U.S. House,17,NONPARTISAN,50002,write-in,21
+JoDAVIESS,Countywide,U.S. House,17,NONPARTISAN,50002,write-in,21
 JoDAVIESS,APPLE RIVER,State Senate,45,Republican,7300,TIM BIVINS,99
 JoDAVIESS,BERREMAN,State Senate,45,Republican,7300,TIM BIVINS,46
 JoDAVIESS,COUNCIL HILL,State Senate,45,Republican,7300,TIM BIVINS,42
@@ -156883,7 +156883,7 @@ KENDALL,SEWARD 2,Governor,,Libertarian,6820,GRIMM/CUMMINGS,7
 KENDALL,SEWARD 3,Governor,,Democratic,180,QUINN/VALLAS,181
 KENDALL,SEWARD 3,Governor,,Republican,155,RAUNER/SANGUINETTI,129
 KENDALL,SEWARD 3,Governor,,Libertarian,6820,GRIMM/CUMMINGS,13
-KENDALL,,Governor,,NONPARTISAN,50019,write-in,49
+KENDALL,Countywide,Governor,,NONPARTISAN,50019,write-in,49
 KENDALL,BIG GROVE 1,Attorney General,,Democratic,6850,LISA MADIGAN,141
 KENDALL,BIG GROVE 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,237
 KENDALL,BIG GROVE 1,Attorney General,,Libertarian,6855,BEN KOYL,13
@@ -157631,7 +157631,7 @@ KENDALL,SEWARD 2,State Comptroller,,Libertarian,6905,JULIE FOX,10
 KENDALL,SEWARD 3,State Comptroller,,Democratic,6900,SHEILA SIMON,175
 KENDALL,SEWARD 3,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,116
 KENDALL,SEWARD 3,State Comptroller,,Libertarian,6905,JULIE FOX,29
-KENDALL,,State Comptroller,,NONPARTISAN,50018,write-in,24
+KENDALL,Countywide,State Comptroller,,NONPARTISAN,50018,write-in,24
 KENDALL,BIG GROVE 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,89
 KENDALL,BIG GROVE 1,State Treasurer,,Republican,6920,TOM CROSS,275
 KENDALL,BIG GROVE 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,28
@@ -158223,7 +158223,7 @@ KENDALL,OSWEGO 8,State Representative,97,Democratic,8065,MOIRA K. DUNN,222
 KENDALL,OSWEGO 8,State Representative,97,Republican,8055,MARK BATINICK,238
 KENDALL,OSWEGO 9,State Representative,97,Democratic,8065,MOIRA K. DUNN,177
 KENDALL,OSWEGO 9,State Representative,97,Republican,8055,MARK BATINICK,214
-KENDALL,,State Representative,97,NONPARTISAN,50017,write-in,33
+KENDALL,Countywide,State Representative,97,NONPARTISAN,50017,write-in,33
 KNOX,CEDAR FIRST,U.S. Senate,,Democratic,6795,RICHARD DURBIN,152
 KNOX,CEDAR FIRST,U.S. Senate,,Republican,6790,JAMES OBERWEIS,99
 KNOX,CEDAR FIRST,U.S. Senate,,Libertarian,6800,SHARON HANSEN,16
@@ -160276,7 +160276,7 @@ LAKE,Zion 414,U.S. Senate,,Libertarian,6800,Sharon Hansen,16
 LAKE,Zion 415,U.S. Senate,,Democratic,6795,Richard J. Durbin,226
 LAKE,Zion 415,U.S. Senate,,Republican,6790,"James D. ""Jim"" Oberweis",176
 LAKE,Zion 415,U.S. Senate,,Libertarian,6800,Sharon Hansen,26
-LAKE,,U.S. Senate,,NONPARTISAN,50008,write-in,213
+LAKE,Countywide,U.S. Senate,,NONPARTISAN,50008,write-in,213
 LAKE,Antioch 1,Governor,,Democratic,180,Pat Quinn,182
 LAKE,Antioch 1,Governor,,Republican,155,Bruce Rauner,362
 LAKE,Antioch 1,Governor,,Libertarian,6820,Chad Grimm,23
@@ -161522,7 +161522,7 @@ LAKE,Zion 414,Governor,,Libertarian,6820,Chad Grimm,11
 LAKE,Zion 415,Governor,,Democratic,180,Pat Quinn,223
 LAKE,Zion 415,Governor,,Republican,155,Bruce Rauner,199
 LAKE,Zion 415,Governor,,Libertarian,6820,Chad Grimm,18
-LAKE,,Governor,,NONPARTISAN,50006,write-in,294
+LAKE,Countywide,Governor,,NONPARTISAN,50006,write-in,294
 LAKE,Antioch 1,Attorney General,,Democratic,6850,Lisa Madigan,293
 LAKE,Antioch 1,Attorney General,,Republican,6845,Paul M. Schimpf,255
 LAKE,Antioch 1,Attorney General,,Libertarian,6855,Ben Koyl,18
@@ -164013,7 +164013,7 @@ LAKE,Zion 414,Secretary of State,,Libertarian,6880,Christopher Michel,13
 LAKE,Zion 415,Secretary of State,,Democratic,6875,Jesse White,293
 LAKE,Zion 415,Secretary of State,,Republican,6870,Michael Webster,132
 LAKE,Zion 415,Secretary of State,,Libertarian,6880,Christopher Michel,14
-LAKE,,Secretary of State,,NONPARTISAN,50007,write-in,144
+LAKE,Countywide,Secretary of State,,NONPARTISAN,50007,write-in,144
 LAKE,Antioch 1,State Comptroller,,Democratic,6900,Sheila Simon,204
 LAKE,Antioch 1,State Comptroller,,Republican,6895,Judy Baar Topinka,324
 LAKE,Antioch 1,State Comptroller,,Libertarian,6905,Julie Fox,35
@@ -165259,7 +165259,7 @@ LAKE,Zion 414,State Comptroller,,Libertarian,6905,Julie Fox,36
 LAKE,Zion 415,State Comptroller,,Democratic,6900,Sheila Simon,209
 LAKE,Zion 415,State Comptroller,,Republican,6895,Judy Baar Topinka,197
 LAKE,Zion 415,State Comptroller,,Libertarian,6905,Julie Fox,29
-LAKE,,State Comptroller,,NONPARTISAN,50005,write-in,196
+LAKE,Countywide,State Comptroller,,NONPARTISAN,50005,write-in,196
 LAKE,Antioch 1,State Treasurer,,Democratic,6925,Michael W. Frerichs,196
 LAKE,Antioch 1,State Treasurer,,Republican,6920,Tom Cross,328
 LAKE,Antioch 1,State Treasurer,,Libertarian,6930,Matthew Skopek,31
@@ -168275,7 +168275,7 @@ LAKE,Wauconda 338,State Representative,62,Democratic,7810,Sam Yingling,198
 LAKE,Wauconda 338,State Representative,62,Republican,7805,Rod Drobinski,274
 LAKE,Wauconda 339,State Representative,62,Democratic,7810,Sam Yingling,238
 LAKE,Wauconda 339,State Representative,62,Republican,7805,Rod Drobinski,284
-LAKE,,State Representative,62,NONPARTISAN,50004,write-in,50
+LAKE,Countywide,State Representative,62,NONPARTISAN,50004,write-in,50
 LAKE,Antioch 1,State Representative,64,Democratic,7835,Joel Mains,183
 LAKE,Antioch 1,State Representative,64,Republican,7830,Barbara Wheeler,359
 LAKE,Antioch 10,State Representative,64,Democratic,7835,Joel Mains,155
@@ -169066,7 +169066,7 @@ LaSALLE,WALLACE 1,Governor,,Libertarian,6820,(CHAD GRIMM,4
 LaSALLE,WALTHAM 1,Governor,,Democratic,180,(PAT QUINN,67
 LaSALLE,WALTHAM 1,Governor,,Republican,155,(BRUCE RAUNER,131
 LaSALLE,WALTHAM 1,Governor,,Libertarian,6820,(CHAD GRIMM,7
-LaSALLE,,Governor,,NONPARTISAN,50001,write-in,220
+LaSALLE,Countywide,Governor,,NONPARTISAN,50001,write-in,220
 LaSALLE,ADAMS 1,Attorney General,,Democratic,6850,LISA MADIGAN,129
 LaSALLE,ADAMS 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,142
 LaSALLE,ADAMS 1,Attorney General,,Libertarian,6855,BEN KOYL,5
@@ -170138,7 +170138,7 @@ LaSALLE,WALLACE 1,State Comptroller,,Libertarian,6905,JULIE FOX,5
 LaSALLE,WALTHAM 1,State Comptroller,,Democratic,6900,SHEILA SIMON,70
 LaSALLE,WALTHAM 1,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,124
 LaSALLE,WALTHAM 1,State Comptroller,,Libertarian,6905,JULIE FOX,10
-LaSALLE,,State Comptroller,,NONPARTISAN,50000,write-in,26
+LaSALLE,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,26
 LaSALLE,ADAMS 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,93
 LaSALLE,ADAMS 1,State Treasurer,,Republican,6920,TOM CROSS,176
 LaSALLE,ADAMS 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,9
@@ -171138,7 +171138,7 @@ LAWRENCE,PETTY 25,Governor,,NONPARTISAN,6820,GRIMM/CUMMINGS,10
 LAWRENCE,RUSSELL 27,Governor,,Democratic,180,QUINN/VALLAS,52
 LAWRENCE,RUSSELL 27,Governor,,Republican,155,RAUNER/SANGUINETTI,122
 LAWRENCE,RUSSELL 27,Governor,,NONPARTISAN,6820,GRIMM/CUMMINGS,12
-LAWRENCE,,Governor,,NONPARTISAN,50011,write-in,7
+LAWRENCE,Countywide,Governor,,NONPARTISAN,50011,write-in,7
 LAWRENCE,ALLISON 1,Attorney General,,Democratic,6850,LISA MADIGAN,42
 LAWRENCE,ALLISON 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,41
 LAWRENCE,ALLISON 1,Attorney General,,NONPARTISAN,6855,BEN KOYL,2
@@ -173986,8 +173986,8 @@ LOGAN,WEST LINCOLN 6,Governor,,Libertarian,6820,GRIMM/CUMMINGS,33
 LOGAN,WEST LINCOLN 7,Governor,,Democratic,180,QUINN/VALLAS,51
 LOGAN,WEST LINCOLN 7,Governor,,Republican,155,RAUNER/SANGUINETTI,207
 LOGAN,WEST LINCOLN 7,Governor,,Libertarian,6820,GRIMM/CUMMINGS,11
-LOGAN,,Governor,,NONPARTISAN,50001,write-in,54
-LOGAN,,Governor,,NONPARTISAN,9005,Michael W. Scruggs,0
+LOGAN,Countywide,Governor,,NONPARTISAN,50001,write-in,54
+LOGAN,Countywide,Governor,,NONPARTISAN,9005,Michael W. Scruggs,0
 LOGAN,AETNA,Attorney General,,Democratic,6850,LISA MADIGAN,85
 LOGAN,AETNA,Attorney General,,Republican,6845,PAUL M. SCHIMPF,106
 LOGAN,AETNA,Attorney General,,Libertarian,6855,BEN KOYL,6
@@ -174249,7 +174249,7 @@ LOGAN,WEST LINCOLN 6,State Comptroller,,Libertarian,6905,JULIE FOX,17
 LOGAN,WEST LINCOLN 7,State Comptroller,,Democratic,6900,SHEILA SIMON,54
 LOGAN,WEST LINCOLN 7,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,201
 LOGAN,WEST LINCOLN 7,State Comptroller,,Libertarian,6905,JULIE FOX,13
-LOGAN,,State Comptroller,,NONPARTISAN,50000,write-in,12
+LOGAN,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,12
 LOGAN,AETNA,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,37
 LOGAN,AETNA,State Treasurer,,Republican,6920,TOM CROSS,152
 LOGAN,AETNA,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,10
@@ -178516,7 +178516,7 @@ MADISON,WOOD RIVER 26,U.S. Senate,,Libertarian,6800,SHARON HANSEN,22
 MADISON,WOOD RIVER 27,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,63
 MADISON,WOOD RIVER 27,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",56
 MADISON,WOOD RIVER 27,U.S. Senate,,Libertarian,6800,SHARON HANSEN,7
-MADISON,,U.S. Senate,,NONPARTISAN,50009,write-in,64
+MADISON,Countywide,U.S. Senate,,NONPARTISAN,50009,write-in,64
 MADISON,ALHAMBRA 01,Governor,,Democratic,180,PAT QUINN/PAUL VALLAS,108
 MADISON,ALHAMBRA 01,Governor,,Republican,155,BRUCE RAUNER/EVELYN SANGUINETT,273
 MADISON,ALHAMBRA 01,Governor,,Libertarian,6820,CHAD GRIMM/ALEXANDER CUMMINGS,28
@@ -179192,7 +179192,7 @@ MADISON,WOOD RIVER 26,Governor,,Libertarian,6820,CHAD GRIMM/ALEXANDER CUMMINGS,3
 MADISON,WOOD RIVER 27,Governor,,Democratic,180,PAT QUINN/PAUL VALLAS,47
 MADISON,WOOD RIVER 27,Governor,,Republican,155,BRUCE RAUNER/EVELYN SANGUINETT,65
 MADISON,WOOD RIVER 27,Governor,,Libertarian,6820,CHAD GRIMM/ALEXANDER CUMMINGS,12
-MADISON,,Governor,,NONPARTISAN,50007,write-in,157
+MADISON,Countywide,Governor,,NONPARTISAN,50007,write-in,157
 MADISON,ALHAMBRA 01,Attorney General,,Democratic,6850,LISA MADIGAN,135
 MADISON,ALHAMBRA 01,Attorney General,,Republican,6845,PAUL M. SCHIMPF,247
 MADISON,ALHAMBRA 01,Attorney General,,Libertarian,6855,BEN KOYL,23
@@ -180543,7 +180543,7 @@ MADISON,WOOD RIVER 26,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,22
 MADISON,WOOD RIVER 27,Secretary of State,,Democratic,6875,JESSE WHITE,72
 MADISON,WOOD RIVER 27,Secretary of State,,Republican,6870,MICHAEL WEBSTER,47
 MADISON,WOOD RIVER 27,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,7
-MADISON,,Secretary of State,,NONPARTISAN,50008,write-in,49
+MADISON,Countywide,Secretary of State,,NONPARTISAN,50008,write-in,49
 MADISON,ALHAMBRA 01,State Comptroller,,Democratic,6900,SHEILA SIMON,116
 MADISON,ALHAMBRA 01,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,255
 MADISON,ALHAMBRA 01,State Comptroller,,Libertarian,6905,JULIE FOX,33
@@ -181219,7 +181219,7 @@ MADISON,WOOD RIVER 26,State Comptroller,,Libertarian,6905,JULIE FOX,27
 MADISON,WOOD RIVER 27,State Comptroller,,Democratic,6900,SHEILA SIMON,54
 MADISON,WOOD RIVER 27,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,63
 MADISON,WOOD RIVER 27,State Comptroller,,Libertarian,6905,JULIE FOX,8
-MADISON,,State Comptroller,,NONPARTISAN,50006,write-in,61
+MADISON,Countywide,State Comptroller,,NONPARTISAN,50006,write-in,61
 MADISON,ALHAMBRA 01,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,120
 MADISON,ALHAMBRA 01,State Treasurer,,Republican,6920,TOM CROSS,253
 MADISON,ALHAMBRA 01,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,27
@@ -184212,7 +184212,7 @@ MARSHALL,STEUBEN,Governor,,Libertarian,6820,GRIMM/CUMMINGS,41
 MARSHALL,WHITEFIELD,Governor,,Democratic,180,QUINN/VALLAS,29
 MARSHALL,WHITEFIELD,Governor,,Republican,155,RAUNER/SANGUINETTI,83
 MARSHALL,WHITEFIELD,Governor,,Libertarian,6820,GRIMM/CUMMINGS,9
-MARSHALL,,Governor,,NONPARTISAN,50006,write-in,11
+MARSHALL,Countywide,Governor,,NONPARTISAN,50006,write-in,11
 MARSHALL,BELL PLAIN,Attorney General,,Democratic,6850,LISA MADIGAN,68
 MARSHALL,BELL PLAIN,Attorney General,,Republican,6845,PAUL M. SCHIMPF,64
 MARSHALL,BELL PLAIN,Attorney General,,Libertarian,6855,BEN KOYL,5
@@ -184339,7 +184339,7 @@ MARSHALL,STEUBEN,State Comptroller,,Libertarian,6905,JULIE FOX,32
 MARSHALL,WHITEFIELD,State Comptroller,,Democratic,6900,SHEILA SIMON,37
 MARSHALL,WHITEFIELD,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,77
 MARSHALL,WHITEFIELD,State Comptroller,,Libertarian,6905,JULIE FOX,7
-MARSHALL,,State Comptroller,,NONPARTISAN,50005,write-in,2
+MARSHALL,Countywide,State Comptroller,,NONPARTISAN,50005,write-in,2
 MARSHALL,BELL PLAIN,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,52
 MARSHALL,BELL PLAIN,State Treasurer,,Republican,6920,TOM CROSS,71
 MARSHALL,BELL PLAIN,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,13
@@ -185003,7 +185003,7 @@ MASSAC,WASHINGTON,U.S. Senate,,Libertarian,6800,SHARON HANSEN,8
 MASSAC,WEST BROOKLYN,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,85
 MASSAC,WEST BROOKLYN,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",117
 MASSAC,WEST BROOKLYN,U.S. Senate,,Libertarian,6800,SHARON HANSEN,7
-MASSAC,,U.S. Senate,,NONPARTISAN,50003,write-in,2
+MASSAC,Countywide,U.S. Senate,,NONPARTISAN,50003,write-in,2
 MASSAC,ADKINS,Governor,,Democratic,180,QUINN/VALLAS,146
 MASSAC,ADKINS,Governor,,Republican,155,RAUNER/SANGUINETTI,263
 MASSAC,ADKINS,Governor,,Libertarian,6820,GRIMM/CUMMINGS,21
@@ -185055,7 +185055,7 @@ MASSAC,WASHINGTON,Governor,,Libertarian,6820,GRIMM/CUMMINGS,9
 MASSAC,WEST BROOKLYN,Governor,,Democratic,180,QUINN/VALLAS,85
 MASSAC,WEST BROOKLYN,Governor,,Republican,155,RAUNER/SANGUINETTI,124
 MASSAC,WEST BROOKLYN,Governor,,Libertarian,6820,GRIMM/CUMMINGS,6
-MASSAC,,Governor,,NONPARTISAN,50002,write-in,2
+MASSAC,Countywide,Governor,,NONPARTISAN,50002,write-in,2
 MASSAC,ADKINS,Attorney General,,Democratic,6850,LISA MADIGAN,197
 MASSAC,ADKINS,Attorney General,,Republican,6845,PAUL M. SCHIMPF,217
 MASSAC,ADKINS,Attorney General,,Libertarian,6855,BEN KOYL,12
@@ -185311,7 +185311,7 @@ MASSAC,METROPOLIS 3,State Representative,118,Democratic,8230,BRANDON W. PHELPS,1
 MASSAC,METROPOLIS 4,State Representative,118,Democratic,8230,BRANDON W. PHELPS,108
 MASSAC,WASHINGTON,State Representative,118,Democratic,8230,BRANDON W. PHELPS,264
 MASSAC,WEST BROOKLYN,State Representative,118,Democratic,8230,BRANDON W. PHELPS,163
-MASSAC,,State Representative,118,NONPARTISAN,50000,write-in,99
+MASSAC,Countywide,State Representative,118,NONPARTISAN,50000,write-in,99
 McDONOUGH,BETHEL,U.S. Senate,,Democratic,6795,RICHARD DURBIN,33
 McDONOUGH,BETHEL,U.S. Senate,,Republican,6790,JIM OBERWEIS,80
 McDONOUGH,BETHEL,U.S. Senate,,Libertarian,6800,SHARON HANSEN,4
@@ -193639,7 +193639,7 @@ MENARD,SOUTHWEST MENARD,U.S. Senate,,Libertarian,6800,SHARON HANSEN,5
 MENARD,WEST PETERSBURG,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,173
 MENARD,WEST PETERSBURG,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",304
 MENARD,WEST PETERSBURG,U.S. Senate,,Libertarian,6800,SHARON HANSEN,18
-MENARD,,U.S. Senate,,NONPARTISAN,50002,write-in,5
+MENARD,Countywide,U.S. Senate,,NONPARTISAN,50002,write-in,5
 MENARD,EAST MENARD,Governor,,Democratic,180,QUINN/VALLAS,57
 MENARD,EAST MENARD,Governor,,Republican,155,RAUNER/SANGUINETTI,172
 MENARD,EAST MENARD,Governor,,Libertarian,6820,GRIMM/CUMMINGS,21
@@ -193682,7 +193682,7 @@ MENARD,SOUTHWEST MENARD,Governor,,Libertarian,6820,GRIMM/CUMMINGS,18
 MENARD,WEST PETERSBURG,Governor,,Democratic,180,QUINN/VALLAS,147
 MENARD,WEST PETERSBURG,Governor,,Republican,155,RAUNER/SANGUINETTI,321
 MENARD,WEST PETERSBURG,Governor,,Libertarian,6820,GRIMM/CUMMINGS,25
-MENARD,,Governor,,NONPARTISAN,50001,write-in,23
+MENARD,Countywide,Governor,,NONPARTISAN,50001,write-in,23
 MENARD,EAST MENARD,Attorney General,,Democratic,6850,LISA MADIGAN,91
 MENARD,EAST MENARD,Attorney General,,Republican,6845,PAUL M. SCHIMPF,150
 MENARD,EAST MENARD,Attorney General,,Libertarian,6855,BEN KOYL,10
@@ -193809,7 +193809,7 @@ MENARD,SOUTHWEST MENARD,State Comptroller,,Libertarian,6905,JULIE FOX,8
 MENARD,WEST PETERSBURG,State Comptroller,,Democratic,6900,SHEILA SIMON,107
 MENARD,WEST PETERSBURG,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,365
 MENARD,WEST PETERSBURG,State Comptroller,,Libertarian,6905,JULIE FOX,20
-MENARD,,State Comptroller,,NONPARTISAN,50000,write-in,2
+MENARD,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,2
 MENARD,EAST MENARD,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,51
 MENARD,EAST MENARD,State Treasurer,,Republican,6920,TOM CROSS,186
 MENARD,EAST MENARD,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,9
@@ -194038,7 +194038,7 @@ MERCER,RIVOLI,Governor,,Libertarian,6820,GRIMM/CUMMINGS,23
 MERCER,SUEZ,Governor,,Democratic,180,QUINN/VALLAS,88
 MERCER,SUEZ,Governor,,Republican,155,RAUNER/SANGUINETTI,130
 MERCER,SUEZ,Governor,,Libertarian,6820,GRIMM/CUMMINGS,19
-MERCER,,Governor,,NONPARTISAN,50001,write-in,7
+MERCER,Countywide,Governor,,NONPARTISAN,50001,write-in,7
 MERCER,ABINGTON,Attorney General,,Democratic,6850,LISA MADIGAN,85
 MERCER,ABINGTON,Attorney General,,Republican,6845,PAUL M. SCHIMPF,81
 MERCER,ABINGTON,Attorney General,,Libertarian,6855,BEN KOYL,12
@@ -194255,7 +194255,7 @@ MERCER,RIVOLI,State Comptroller,,Libertarian,6905,JULIE FOX,25
 MERCER,SUEZ,State Comptroller,,Democratic,6900,SHEILA SIMON,77
 MERCER,SUEZ,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,136
 MERCER,SUEZ,State Comptroller,,Libertarian,6905,JULIE FOX,16
-MERCER,,State Comptroller,,NONPARTISAN,50000,write-in,4
+MERCER,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,4
 MERCER,ABINGTON,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,47
 MERCER,ABINGTON,State Treasurer,,Republican,6920,TOM CROSS,116
 MERCER,ABINGTON,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,10
@@ -194376,7 +194376,7 @@ MERCER,RIVOLI,U.S. House,17,Democratic,7125,CHERI BUSTOS,200
 MERCER,RIVOLI,U.S. House,17,Republican,7120,BOBBY SCHILLING,215
 MERCER,SUEZ,U.S. House,17,Democratic,7125,CHERI BUSTOS,120
 MERCER,SUEZ,U.S. House,17,Republican,7120,BOBBY SCHILLING,116
-MERCER,,U.S. House,17,NONPARTISAN,50002,write-in,16
+MERCER,Countywide,U.S. House,17,NONPARTISAN,50002,write-in,16
 MERCER,ABINGTON,State Representative,74,Republican,7900,DONALD L. MOFFITT,154
 MERCER,DUNCAN,State Representative,74,Republican,7900,DONALD L. MOFFITT,107
 MERCER,ELIZA,State Representative,74,Republican,7900,DONALD L. MOFFITT,156
@@ -195523,7 +195523,7 @@ MONTGOMERY,WITT 2,Governor,,Libertarian,6820,C. GRIMM/A.CUMMINGS,9
 MONTGOMERY,ZANESVILLE,Governor,,Democratic,180,P. QUINN/P. VALLAS,29
 MONTGOMERY,ZANESVILLE,Governor,,Republican,155,B. RAUNER/E. SANGUINETTI,132
 MONTGOMERY,ZANESVILLE,Governor,,Libertarian,6820,C. GRIMM/A.CUMMINGS,8
-MONTGOMERY,,Governor,,NONPARTISAN,50006,write-in,19
+MONTGOMERY,Countywide,Governor,,NONPARTISAN,50006,write-in,19
 MONTGOMERY,AUDUBON,Attorney General,,Democratic,6850,LISA MADIGAN,82
 MONTGOMERY,AUDUBON,Attorney General,,Republican,6845,PAUL M. SCHIMPF,109
 MONTGOMERY,AUDUBON,Attorney General,,Libertarian,6855,BEN KOYL,4
@@ -197743,7 +197743,7 @@ OGLE,WHITE ROCK,U.S. Senate,,Libertarian,6800,Sharon Hansen,12
 OGLE,WOOSUNG,U.S. Senate,,Democratic,6795,Richard J. Durbin,36
 OGLE,WOOSUNG,U.S. Senate,,Republican,6790,"James D. ""Jim"" Oberweis",93
 OGLE,WOOSUNG,U.S. Senate,,Libertarian,6800,Sharon Hansen,5
-OGLE,,U.S. Senate,,NONPARTISAN,50017,write-in,11
+OGLE,Countywide,U.S. Senate,,NONPARTISAN,50017,write-in,11
 OGLE,BROOKVILLE,Governor,,Democratic,180,(Pat Quinn,16
 OGLE,BROOKVILLE,Governor,,Republican,155,(Bruce Rauner,73
 OGLE,BROOKVILLE,Governor,,Libertarian,6820,(Chad Grimm,5
@@ -197900,8 +197900,8 @@ OGLE,WHITE ROCK,Governor,,Libertarian,6820,(Chad Grimm,10
 OGLE,WOOSUNG,Governor,,Democratic,180,(Pat Quinn,34
 OGLE,WOOSUNG,Governor,,Republican,155,(Bruce Rauner,91
 OGLE,WOOSUNG,Governor,,Libertarian,6820,(Chad Grimm,10
-OGLE,,Governor,,NONPARTISAN,9005,Aaron Merreighn,0
-OGLE,,Governor,,NONPARTISAN,50016,write-in,30
+OGLE,Countywide,Governor,,NONPARTISAN,9005,Aaron Merreighn,0
+OGLE,Countywide,Governor,,NONPARTISAN,50016,write-in,30
 OGLE,BROOKVILLE,Attorney General,,Democratic,6850,Lisa Madigan,34
 OGLE,BROOKVILLE,Attorney General,,Republican,6845,Paul M. Schimpf,56
 OGLE,BROOKVILLE,Attorney General,,Libertarian,6855,Ben Koyl,2
@@ -198370,7 +198370,7 @@ OGLE,WHITE ROCK,State Comptroller,,Libertarian,6905,Julie Fox,19
 OGLE,WOOSUNG,State Comptroller,,Democratic,6900,Sheila Simon,31
 OGLE,WOOSUNG,State Comptroller,,Republican,6895,Judy Baar Topinka,97
 OGLE,WOOSUNG,State Comptroller,,Libertarian,6905,Julie Fox,7
-OGLE,,State Comptroller,,NONPARTISAN,50015,write-in,6
+OGLE,Countywide,State Comptroller,,NONPARTISAN,50015,write-in,6
 OGLE,BROOKVILLE,State Treasurer,,Democratic,6925,Michael W. Frerichs,20
 OGLE,BROOKVILLE,State Treasurer,,Republican,6920,Tom Cross,68
 OGLE,BROOKVILLE,State Treasurer,,Libertarian,6930,Matthew Skopek,2
@@ -207649,7 +207649,7 @@ SALINE,STONEFORT,Governor,,Libertarian,6820,GRIMM/CUMMINGS,8
 SALINE,TATE,Governor,,Democratic,180,QUINN/VALLAS,12
 SALINE,TATE,Governor,,Republican,155,RAUNER/SANGUINETTI,72
 SALINE,TATE,Governor,,Libertarian,6820,GRIMM/CUMMINGS,7
-SALINE,,Governor,,NONPARTISAN,50016,write-in,25
+SALINE,Countywide,Governor,,NONPARTISAN,50016,write-in,25
 SALINE,BRUSHY,Attorney General,,Democratic,6850,LISA MADIGAN,145
 SALINE,BRUSHY,Attorney General,,Republican,6845,PAUL M. SCHIMPF,189
 SALINE,BRUSHY,Attorney General,,Libertarian,6855,BEN KOYL,12
@@ -207902,7 +207902,7 @@ SALINE,STONEFORT,State Comptroller,,Libertarian,6905,JULIE FOX,9
 SALINE,TATE,State Comptroller,,Democratic,6900,SHEILA SIMON,35
 SALINE,TATE,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,51
 SALINE,TATE,State Comptroller,,Libertarian,6905,JULIE FOX,5
-SALINE,,State Comptroller,,NONPARTISAN,50015,write-in,3
+SALINE,Countywide,State Comptroller,,NONPARTISAN,50015,write-in,3
 SALINE,BRUSHY,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,94
 SALINE,BRUSHY,State Treasurer,,Republican,6920,TOM CROSS,206
 SALINE,BRUSHY,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,17
@@ -208071,7 +208071,7 @@ SALINE,RALEIGH,State Representative,118,Democratic,8230,BRANDON W. PHELPS,325
 SALINE,RECTOR,State Representative,118,Democratic,8230,BRANDON W. PHELPS,22
 SALINE,STONEFORT,State Representative,118,Democratic,8230,BRANDON W. PHELPS,84
 SALINE,TATE,State Representative,118,Democratic,8230,BRANDON W. PHELPS,62
-SALINE,,State Representative,118,NONPARTISAN,50014,write-in,202
+SALINE,Countywide,State Representative,118,NONPARTISAN,50014,write-in,202
 SANGAMON,AUBURN 001,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,122
 SANGAMON,AUBURN 001,U.S. Senate,,Republican,6790,"JAMES D. ""JIM"" OBERWEIS",225
 SANGAMON,AUBURN 001,U.S. Senate,,Libertarian,6800,SHARON HANSEN,15
@@ -209152,7 +209152,7 @@ SANGAMON,WOODSIDE 012,Governor,,Libertarian,6820,(CHAD GRIMM,17
 SANGAMON,WOODSIDE 013,Governor,,Democratic,180,(PAT QUINN,71
 SANGAMON,WOODSIDE 013,Governor,,Republican,155,(BRUCE RAUNER,46
 SANGAMON,WOODSIDE 013,Governor,,Libertarian,6820,(CHAD GRIMM,14
-SANGAMON,,Governor,,NONPARTISAN,50001,write-in,290
+SANGAMON,Countywide,Governor,,NONPARTISAN,50001,write-in,290
 SANGAMON,AUBURN 001,Attorney General,,Democratic,6850,LISA MADIGAN,164
 SANGAMON,AUBURN 001,Attorney General,,Republican,6845,PAUL M. SCHIMPF,187
 SANGAMON,AUBURN 001,Attorney General,,Libertarian,6855,BEN KOYL,10
@@ -210233,7 +210233,7 @@ SANGAMON,WOODSIDE 012,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,11
 SANGAMON,WOODSIDE 013,Secretary of State,,Democratic,6875,JESSE WHITE,91
 SANGAMON,WOODSIDE 013,Secretary of State,,Republican,6870,MICHAEL WEBSTER,37
 SANGAMON,WOODSIDE 013,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,6
-SANGAMON,,Secretary of State,,NONPARTISAN,50002,write-in,63
+SANGAMON,Countywide,Secretary of State,,NONPARTISAN,50002,write-in,63
 SANGAMON,AUBURN 001,State Comptroller,,Democratic,6900,SHEILA SIMON,94
 SANGAMON,AUBURN 001,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,247
 SANGAMON,AUBURN 001,State Comptroller,,Libertarian,6905,JULIE FOX,18
@@ -210774,7 +210774,7 @@ SANGAMON,WOODSIDE 012,State Comptroller,,Libertarian,6905,JULIE FOX,9
 SANGAMON,WOODSIDE 013,State Comptroller,,Democratic,6900,SHEILA SIMON,61
 SANGAMON,WOODSIDE 013,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,66
 SANGAMON,WOODSIDE 013,State Comptroller,,Libertarian,6905,JULIE FOX,5
-SANGAMON,,State Comptroller,,NONPARTISAN,50000,write-in,53
+SANGAMON,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,53
 SANGAMON,AUBURN 001,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,109
 SANGAMON,AUBURN 001,State Treasurer,,Republican,6920,TOM CROSS,229
 SANGAMON,AUBURN 001,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,15
@@ -219345,7 +219345,7 @@ STARK,WEST TOULON,Governor,,Libertarian,6820,GRIMM/CUMMINGS,18
 STARK,WESTJERSEY,Governor,,Democratic,180,QUINN/VALLAS,21
 STARK,WESTJERSEY,Governor,,Republican,155,RAUNER/SANGUINETTI,86
 STARK,WESTJERSEY,Governor,,Libertarian,6820,GRIMM/CUMMINGS,9
-STARK,,Governor,,NONPARTISAN,50001,write-in,5
+STARK,Countywide,Governor,,NONPARTISAN,50001,write-in,5
 STARK,EAST TOULON,Attorney General,,Democratic,6850,LISA MADIGAN,182
 STARK,EAST TOULON,Attorney General,,Republican,6845,PAUL M. SCHIMPF,187
 STARK,EAST TOULON,Attorney General,,Libertarian,6855,BEN KOYL,16
@@ -219427,7 +219427,7 @@ STARK,WEST TOULON,State Comptroller,,Libertarian,6905,JULIE FOX,21
 STARK,WESTJERSEY,State Comptroller,,Democratic,6900,SHEILA SIMON,18
 STARK,WESTJERSEY,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,89
 STARK,WESTJERSEY,State Comptroller,,Libertarian,6905,JULIE FOX,8
-STARK,,State Comptroller,,NONPARTISAN,50000,write-in,1
+STARK,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,1
 STARK,EAST TOULON,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,134
 STARK,EAST TOULON,State Treasurer,,Republican,6920,TOM CROSS,219
 STARK,EAST TOULON,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,19
@@ -219724,7 +219724,7 @@ STEPHENSON,WEST POINT 3,Governor,,Libertarian,6820,GRIMM/CUMMINGS,10
 STEPHENSON,WINSLOW,Governor,,Democratic,180,QUINN/VALLAS,41
 STEPHENSON,WINSLOW,Governor,,Republican,155,RAUNER/SANGUINETTI,142
 STEPHENSON,WINSLOW,Governor,,Libertarian,6820,GRIMM/CUMMINGS,10
-STEPHENSON,,Governor,,NONPARTISAN,50018,write-in,33
+STEPHENSON,Countywide,Governor,,NONPARTISAN,50018,write-in,33
 STEPHENSON,BUCKEYE,Attorney General,,Democratic,6850,LISA MADIGAN,243
 STEPHENSON,BUCKEYE,Attorney General,,Republican,6845,PAUL M. SCHIMPF,279
 STEPHENSON,BUCKEYE,Attorney General,,Libertarian,6855,BEN KOYL,15
@@ -220085,7 +220085,7 @@ STEPHENSON,WEST POINT 3,State Comptroller,,Libertarian,6905,JULIE FOX,18
 STEPHENSON,WINSLOW,State Comptroller,,Democratic,6900,SHEILA SIMON,33
 STEPHENSON,WINSLOW,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,143
 STEPHENSON,WINSLOW,State Comptroller,,Libertarian,6905,JULIE FOX,16
-STEPHENSON,,State Comptroller,,NONPARTISAN,50017,write-in,12
+STEPHENSON,Countywide,State Comptroller,,NONPARTISAN,50017,write-in,12
 STEPHENSON,BUCKEYE,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,157
 STEPHENSON,BUCKEYE,State Treasurer,,Republican,6920,TOM CROSS,345
 STEPHENSON,BUCKEYE,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,20
@@ -220286,7 +220286,7 @@ STEPHENSON,WEST POINT 3,U.S. House,17,Democratic,7125,CHERI BUSTOS,112
 STEPHENSON,WEST POINT 3,U.S. House,17,Republican,7120,BOBBY SCHILLING,152
 STEPHENSON,WINSLOW,U.S. House,17,Democratic,7125,CHERI BUSTOS,78
 STEPHENSON,WINSLOW,U.S. House,17,Republican,7120,BOBBY SCHILLING,114
-STEPHENSON,,U.S. House,17,NONPARTISAN,50019,write-in,40
+STEPHENSON,Countywide,U.S. House,17,NONPARTISAN,50019,write-in,40
 STEPHENSON,BUCKEYE,State Senate,45,Republican,7300,TIM BIVINS,458
 STEPHENSON,DAKOTA,State Senate,45,Republican,7300,TIM BIVINS,191
 STEPHENSON,ERIN,State Senate,45,Republican,7300,TIM BIVINS,150
@@ -225798,7 +225798,7 @@ WABASH,MT CARMEL 9,Governor,,Libertarian,6820,GRIMM/CUMMINGS,5
 WABASH,WABASH 10,Governor,,Democratic,180,QUINN/VALLAS,90
 WABASH,WABASH 10,Governor,,Republican,155,RAUNER/SANGUINETTI,270
 WABASH,WABASH 10,Governor,,Libertarian,6820,GRIMM/CUMMINGS,19
-WABASH,,Governor,,NONPARTISAN,50001,write-in,9
+WABASH,Countywide,Governor,,NONPARTISAN,50001,write-in,9
 WABASH,BELLMONT 14,Attorney General,,Democratic,6850,LISA MADIGAN,69
 WABASH,BELLMONT 14,Attorney General,,Republican,6845,PAUL M. SCHIMPF,157
 WABASH,BELLMONT 14,Attorney General,,Libertarian,6855,BEN KOYL,6
@@ -225943,7 +225943,7 @@ WABASH,MT CARMEL 9,State Comptroller,,Libertarian,6905,JULIE FOX,10
 WABASH,WABASH 10,State Comptroller,,Democratic,6900,SHEILA SIMON,100
 WABASH,WABASH 10,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,249
 WABASH,WABASH 10,State Comptroller,,Libertarian,6905,JULIE FOX,20
-WABASH,,State Comptroller,,NONPARTISAN,50000,write-in,2
+WABASH,Countywide,State Comptroller,,NONPARTISAN,50000,write-in,2
 WABASH,BELLMONT 14,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,53
 WABASH,BELLMONT 14,State Treasurer,,Republican,6920,TOM CROSS,171
 WABASH,BELLMONT 14,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,6
@@ -231976,7 +231976,7 @@ WILL,WILMINGTON PCT 003,Governor,,Libertarian,6820,Grimm / Cummings,26
 WILL,WILTON PCT 001,Governor,,Democratic,180,Quinn / Vallas,81
 WILL,WILTON PCT 001,Governor,,Republican,155,Rauner / Sanguinetti,317
 WILL,WILTON PCT 001,Governor,,Libertarian,6820,Grimm / Cummings,14
-WILL,,Governor,,NONPARTISAN,50014,write-in,406
+WILL,Countywide,Governor,,NONPARTISAN,50014,write-in,406
 WILL,CHANNAHON PCT 001,Attorney General,,Democratic,6850,Lisa Madigan,308
 WILL,CHANNAHON PCT 001,Attorney General,,Republican,6845,Paul M. Schimpf,355
 WILL,CHANNAHON PCT 001,Attorney General,,Libertarian,6855,Ben Koyl,24
@@ -233795,7 +233795,7 @@ WILL,WILMINGTON PCT 003,Secretary of State,,Libertarian,6880,Christopher Michel,
 WILL,WILTON PCT 001,Secretary of State,,Democratic,6875,Jesse White,211
 WILL,WILTON PCT 001,Secretary of State,,Republican,6870,Michael Webster,191
 WILL,WILTON PCT 001,Secretary of State,,Libertarian,6880,Christopher Michel,7
-WILL,,Secretary of State,,NONPARTISAN,50015,write-in,141
+WILL,Countywide,Secretary of State,,NONPARTISAN,50015,write-in,141
 WILL,CHANNAHON PCT 001,State Comptroller,,Democratic,6900,Sheila Simon,208
 WILL,CHANNAHON PCT 001,State Comptroller,,Republican,6895,Judy Baar Topinka,429
 WILL,CHANNAHON PCT 001,State Comptroller,,Libertarian,6905,Julie Fox,46
@@ -234705,7 +234705,7 @@ WILL,WILMINGTON PCT 003,State Comptroller,,Libertarian,6905,Julie Fox,33
 WILL,WILTON PCT 001,State Comptroller,,Democratic,6900,Sheila Simon,122
 WILL,WILTON PCT 001,State Comptroller,,Republican,6895,Judy Baar Topinka,257
 WILL,WILTON PCT 001,State Comptroller,,Libertarian,6905,Julie Fox,26
-WILL,,State Comptroller,,NONPARTISAN,50013,write-in,192
+WILL,Countywide,State Comptroller,,NONPARTISAN,50013,write-in,192
 WILL,CHANNAHON PCT 001,State Treasurer,,Democratic,6925,Michael W. Frerichs,199
 WILL,CHANNAHON PCT 001,State Treasurer,,Republican,6920,Tom Cross,450
 WILL,CHANNAHON PCT 001,State Treasurer,,Libertarian,6930,Matthew Skopek,31
@@ -235765,7 +235765,7 @@ WILL,WILL PCT 001,U.S. House,2,Democratic,6960,Robin Kelly,122
 WILL,WILL PCT 001,U.S. House,2,Republican,6955,Eric M. Wallace,458
 WILL,WILTON PCT 001,U.S. House,2,Democratic,6960,Robin Kelly,109
 WILL,WILTON PCT 001,U.S. House,2,Republican,6955,Eric M. Wallace,279
-WILL,,U.S. House,2,NONPARTISAN,50016,write-in,28
+WILL,Countywide,U.S. House,2,NONPARTISAN,50016,write-in,28
 WILL,DU PAGE PCT 032,U.S. House,3,Democratic,6970,Daniel William Lipinski,98
 WILL,DU PAGE PCT 032,U.S. House,3,Republican,6965,Sharon M. Brannigan,104
 WILL,DU PAGE PCT 033,U.S. House,3,Democratic,6970,Daniel William Lipinski,72
@@ -236773,7 +236773,7 @@ WILL,WHEATLAND PCT 029,State Representative,97,Democratic,8065,Moira K. Dunn,355
 WILL,WHEATLAND PCT 029,State Representative,97,Republican,8055,Mark Batinick,433
 WILL,WHEATLAND PCT 030,State Representative,97,Democratic,8065,Moira K. Dunn,261
 WILL,WHEATLAND PCT 030,State Representative,97,Republican,8055,Mark Batinick,468
-WILL,,State Representative,97,NONPARTISAN,50012,write-in,59
+WILL,Countywide,State Representative,97,NONPARTISAN,50012,write-in,59
 WILL,DU PAGE PCT 009,State Representative,98,Democratic,8075,Natalie A. Manley,326
 WILL,DU PAGE PCT 009,State Representative,98,Republican,8070,Yvonne Bolton,193
 WILL,DU PAGE PCT 014,State Representative,98,Democratic,8075,Natalie A. Manley,389
@@ -237274,7 +237274,7 @@ WILLIAMSON,WEST MARION 8,Governor,,Libertarian,6820,GRIMM/CUMMINGS,13
 WILLIAMSON,WEST MARION 9,Governor,,Democratic,180,QUINN/VALLAS,64
 WILLIAMSON,WEST MARION 9,Governor,,Republican,155,RAUNER/SANGUINETTI,117
 WILLIAMSON,WEST MARION 9,Governor,,Libertarian,6820,GRIMM/CUMMINGS,10
-WILLIAMSON,,Governor,,NONPARTISAN,50018,write-in,74
+WILLIAMSON,Countywide,Governor,,NONPARTISAN,50018,write-in,74
 WILLIAMSON,BLAIRSVILLE 1,Attorney General,,Democratic,6850,LISA MADIGAN,76
 WILLIAMSON,BLAIRSVILLE 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,100
 WILLIAMSON,BLAIRSVILLE 1,Attorney General,,Libertarian,6855,BEN KOYL,2
@@ -237665,7 +237665,7 @@ WILLIAMSON,WEST MARION 8,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL
 WILLIAMSON,WEST MARION 9,Secretary of State,,Democratic,6875,JESSE WHITE,101
 WILLIAMSON,WEST MARION 9,Secretary of State,,Republican,6870,MICHAEL WEBSTER,88
 WILLIAMSON,WEST MARION 9,Secretary of State,,Libertarian,6880,CHRISTOPHER MICHEL,4
-WILLIAMSON,,Secretary of State,,NONPARTISAN,50019,write-in,19
+WILLIAMSON,Countywide,Secretary of State,,NONPARTISAN,50019,write-in,19
 WILLIAMSON,BLAIRSVILLE 1,State Comptroller,,Democratic,6900,SHEILA SIMON,71
 WILLIAMSON,BLAIRSVILLE 1,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,102
 WILLIAMSON,BLAIRSVILLE 1,State Comptroller,,Libertarian,6905,JULIE FOX,3
@@ -237861,7 +237861,7 @@ WILLIAMSON,WEST MARION 8,State Comptroller,,Libertarian,6905,JULIE FOX,13
 WILLIAMSON,WEST MARION 9,State Comptroller,,Democratic,6900,SHEILA SIMON,96
 WILLIAMSON,WEST MARION 9,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,89
 WILLIAMSON,WEST MARION 9,State Comptroller,,Libertarian,6905,JULIE FOX,7
-WILLIAMSON,,State Comptroller,,NONPARTISAN,50017,write-in,22
+WILLIAMSON,Countywide,State Comptroller,,NONPARTISAN,50017,write-in,22
 WILLIAMSON,BLAIRSVILLE 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,54
 WILLIAMSON,BLAIRSVILLE 1,State Treasurer,,Republican,6920,TOM CROSS,113
 WILLIAMSON,BLAIRSVILLE 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,4
@@ -238317,7 +238317,7 @@ WILLIAMSON,WEST MARION 6,State Representative,117,Democratic,8225,JOHN BRADLEY,1
 WILLIAMSON,WEST MARION 7,State Representative,117,Democratic,8225,JOHN BRADLEY,220
 WILLIAMSON,WEST MARION 8,State Representative,117,Democratic,8225,JOHN BRADLEY,266
 WILLIAMSON,WEST MARION 9,State Representative,117,Democratic,8225,JOHN BRADLEY,139
-WILLIAMSON,,State Representative,117,NONPARTISAN,50016,write-in,1037
+WILLIAMSON,Countywide,State Representative,117,NONPARTISAN,50016,write-in,1037
 WINNEBAGO,BURRITT 1,U.S. Senate,,Democratic,6795,RICHARD J. DURBIN,136
 WINNEBAGO,BURRITT 1,U.S. Senate,,Republican,6790,JAMES D. OBERWEIS,286
 WINNEBAGO,BURRITT 1,U.S. Senate,,Libertarian,6800,SHARON HANSEN,21
@@ -241437,7 +241437,7 @@ WOODFORD,WORTH 8,Governor,,Libertarian,6820,GRIMM/CUMMINGS,7
 WOODFORD,WORTH 9,Governor,,Democratic,180,QUINN/VALLAS,103
 WOODFORD,WORTH 9,Governor,,Republican,155,RAUNER/SANGUINETTI,213
 WOODFORD,WORTH 9,Governor,,Libertarian,6820,GRIMM/CUMMINGS,24
-WOODFORD,,Governor,,NONPARTISAN,50025,write-in,47
+WOODFORD,Countywide,Governor,,NONPARTISAN,50025,write-in,47
 WOODFORD,CAZENOVIA 1,Attorney General,,Democratic,6850,LISA MADIGAN,67
 WOODFORD,CAZENOVIA 1,Attorney General,,Republican,6845,PAUL M. SCHIMPF,77
 WOODFORD,CAZENOVIA 1,Attorney General,,Libertarian,6855,BEN KOYL,10
@@ -241843,7 +241843,7 @@ WOODFORD,WORTH 8,State Comptroller,,Libertarian,6905,JULIE FOX,14
 WOODFORD,WORTH 9,State Comptroller,,Democratic,6900,SHEILA SIMON,109
 WOODFORD,WORTH 9,State Comptroller,,Republican,6895,JUDY BAAR TOPINKA,193
 WOODFORD,WORTH 9,State Comptroller,,Libertarian,6905,JULIE FOX,29
-WOODFORD,,State Comptroller,,NONPARTISAN,50024,write-in,7
+WOODFORD,Countywide,State Comptroller,,NONPARTISAN,50024,write-in,7
 WOODFORD,CAZENOVIA 1,State Treasurer,,Democratic,6925,MICHAEL W. FRERICHS,54
 WOODFORD,CAZENOVIA 1,State Treasurer,,Republican,6920,TOM CROSS,86
 WOODFORD,CAZENOVIA 1,State Treasurer,,Libertarian,6930,MATTHEW SKOPEK,11
